@@ -1,0 +1,842 @@
+2025-10-22 20:16:42 [main] INFO  🔹 Processing Excel rows 6 to 50
+2025-10-22 20:16:44 [main] INFO  
+🔹 Processing row 6: 3 in 1 - multi purpose oil
+2025-10-22 20:16:52 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:16:52 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "3 in 1-Multi purpose oil.pdf",
+            "productName": "Multi purpose oil",
+            "manufacturer": "3 in 1",
+            "status": "success",
+            "sdsId": "68f8ee70bfb6e7e698eccc8c"
+        }
+    ]
+}
+2025-10-22 20:16:52 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:16:52 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:16:52 [main] INFO  
+🔹 Processing row 7: 3-in-1 - oil
+2025-10-22 20:16:52 [main] WARN  ⚠️ Download failed for row 7
+2025-10-22 20:16:52 [main] INFO  
+🔹 Processing row 8: 3-in-1 - window trak dry lube
+2025-10-22 20:16:58 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:16:58 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "3-in-1-Window trak dry lube.pdf",
+            "productName": "Window trak dry lube",
+            "manufacturer": "3-in-1",
+            "status": "success",
+            "sdsId": "68f8ee76bfb6e7e698eccc91"
+        }
+    ]
+}
+2025-10-22 20:16:58 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:16:58 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:16:58 [main] INFO  
+🔹 Processing row 9: 30 seconds - outdoor cleaner
+2025-10-22 20:17:03 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:17:03 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "30 seconds-Outdoor cleaner.pdf",
+            "productName": "Outdoor cleaner",
+            "manufacturer": "30 seconds",
+            "status": "success",
+            "sdsId": "68f8ee7bbfb6e7e698eccc96"
+        }
+    ]
+}
+2025-10-22 20:17:03 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:17:03 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:17:03 [main] INFO  
+🔹 Processing row 10: 3C - bead it up hydrophobic polymer
+2025-10-22 20:17:07 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:17:07 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "3C-Bead it up hydrophobic polymer.pdf",
+            "productName": "Bead it up hydrophobic polymer",
+            "manufacturer": "3C",
+            "status": "success",
+            "sdsId": "68f8ee7fbfb6e7e698eccc9b"
+        }
+    ]
+}
+2025-10-22 20:17:07 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:17:07 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:17:07 [main] INFO  
+🔹 Processing row 11: 3D - Speed
+2025-10-22 20:17:13 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:17:13 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "3D-Speed.pdf",
+            "productName": "Speed",
+            "manufacturer": "3D",
+            "status": "success",
+            "sdsId": "68f8ee85bfb6e7e698eccca0"
+        }
+    ]
+}
+2025-10-22 20:17:13 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:17:13 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:17:13 [main] INFO  
+🔹 Processing row 12: 3D - Towel Kleen Soap
+2025-10-22 20:17:18 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:17:18 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "3D-Towel Kleen Soap.pdf",
+            "productName": "Towel Kleen Soap",
+            "manufacturer": "3D",
+            "status": "success",
+            "sdsId": "68f8ee8abfb6e7e698eccca5"
+        }
+    ]
+}
+2025-10-22 20:17:18 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:17:18 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:17:18 [main] INFO  
+🔹 Processing row 13: 3D - True 1 step correction glaze
+2025-10-22 20:17:23 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:17:23 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "3D-True 1 step correction glaze.pdf",
+            "productName": "True 1 step correction glaze",
+            "manufacturer": "3D",
+            "status": "success",
+            "sdsId": "68f8ee8fbfb6e7e698ecccaa"
+        }
+    ]
+}
+2025-10-22 20:17:23 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:17:23 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:17:23 [main] INFO  
+🔹 Processing row 14: 3in1 - garage door lube
+2025-10-22 20:17:28 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:17:28 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "3in1-Garage door lube.pdf",
+            "productName": "Garage door lube",
+            "manufacturer": "3in1",
+            "status": "success",
+            "sdsId": "68f8ee94bfb6e7e698ecccaf"
+        }
+    ]
+}
+2025-10-22 20:17:28 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:17:28 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:17:28 [main] INFO  
+🔹 Processing row 15: 3M - 8310
+2025-10-22 20:17:34 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:17:34 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "3M-8310.pdf",
+            "productName": "8310",
+            "manufacturer": "3M",
+            "status": "success",
+            "sdsId": "68f8ee9abfb6e7e698ecccb4"
+        }
+    ]
+}
+2025-10-22 20:17:34 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:17:34 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:17:34 [main] INFO  
+🔹 Processing row 16: 3M - adhesion promoter
+2025-10-22 20:17:39 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:17:39 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "3M-Adhesion promoter.pdf",
+            "productName": "Adhesion promoter",
+            "manufacturer": "3M",
+            "status": "success",
+            "sdsId": "68f8ee9fbfb6e7e698ecccb9"
+        }
+    ]
+}
+2025-10-22 20:17:39 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:17:39 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:17:39 [main] INFO  
+🔹 Processing row 17: 3M - ADHESIVE Cleaner
+2025-10-22 20:17:44 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:17:44 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "3M-ADHESIVE Cleaner.pdf",
+            "productName": "ADHESIVE Cleaner",
+            "manufacturer": "3M",
+            "status": "success",
+            "sdsId": "68f8eea4bfb6e7e698ecccbe"
+        }
+    ]
+}
+2025-10-22 20:17:44 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:17:44 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:17:44 [main] INFO  
+🔹 Processing row 18: 3M - adhesive remover
+2025-10-22 20:17:49 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:17:49 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "3M-Adhesive remover.pdf",
+            "productName": "Adhesive remover",
+            "manufacturer": "3M",
+            "status": "success",
+            "sdsId": "68f8eea9bfb6e7e698ecccc3"
+        }
+    ]
+}
+2025-10-22 20:17:49 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:17:49 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:17:49 [main] INFO  
+🔹 Processing row 19: 3M - auto glass windshield adhesive
+2025-10-22 20:17:54 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:17:54 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "3M-Auto glass windshield adhesive.pdf",
+            "productName": "Auto glass windshield adhesive",
+            "manufacturer": "3M",
+            "status": "success",
+            "sdsId": "68f8eeaebfb6e7e698ecccc8"
+        }
+    ]
+}
+2025-10-22 20:17:54 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:17:54 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:17:54 [main] INFO  
+🔹 Processing row 20: 3M - autobody sealant
+2025-10-22 20:17:59 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:17:59 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "3M-Autobody sealant.pdf",
+            "productName": "Autobody sealant",
+            "manufacturer": "3M",
+            "status": "success",
+            "sdsId": "68f8eeb3bfb6e7e698eccccd"
+        }
+    ]
+}
+2025-10-22 20:17:59 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:17:59 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:17:59 [main] INFO  
+🔹 Processing row 21: 3M - black weatherstrip
+2025-10-22 20:18:03 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:18:03 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "3M-Black weatherstrip.pdf",
+            "productName": "Black weatherstrip",
+            "manufacturer": "3M",
+            "status": "success",
+            "sdsId": "68f8eeb7bfb6e7e698ecccd2"
+        }
+    ]
+}
+2025-10-22 20:18:03 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:18:03 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:18:03 [main] INFO  
+🔹 Processing row 22: 3M - Body Schutz Rubberized Coating (08864)
+2025-10-22 20:18:09 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:18:09 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "3M-Body Schutz Rubberized Coating (08864).pdf",
+            "productName": "Body Schutz Rubberized Coating (08864)",
+            "manufacturer": "3M",
+            "status": "success",
+            "sdsId": "68f8eebcbfb6e7e698ecccd7"
+        }
+    ]
+}
+2025-10-22 20:18:09 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:18:09 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:18:09 [main] INFO  
+🔹 Processing row 23: 3M - body seam sealer
+2025-10-22 20:18:14 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:18:14 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "3M-Body seam sealer.pdf",
+            "productName": "Body seam sealer",
+            "manufacturer": "3M",
+            "status": "success",
+            "sdsId": "68f8eec2bfb6e7e698ecccdc"
+        }
+    ]
+}
+2025-10-22 20:18:14 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:18:14 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:18:14 [main] INFO  
+🔹 Processing row 24: 3M - Booth Coating (06839)
+2025-10-22 20:18:20 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:18:20 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "3M-Booth Coating (06839).pdf",
+            "productName": "Booth Coating (06839)",
+            "manufacturer": "3M",
+            "status": "success",
+            "sdsId": "68f8eec8bfb6e7e698eccce1"
+        }
+    ]
+}
+2025-10-22 20:18:20 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:18:20 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:18:20 [main] INFO  
+🔹 Processing row 25: 3M - BRAKE CLEANER
+2025-10-22 20:18:24 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:18:24 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "3M-BRAKE CLEANER.pdf",
+            "productName": "BRAKE CLEANER",
+            "manufacturer": "3M",
+            "status": "success",
+            "sdsId": "68f8eeccbfb6e7e698eccce6"
+        }
+    ]
+}
+2025-10-22 20:18:24 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:18:24 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:18:24 [main] INFO  
+🔹 Processing row 26: 3M - Brushable Seam Sealer
+2025-10-22 20:18:29 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:18:29 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "3M-Brushable Seam Sealer.pdf",
+            "productName": "Brushable Seam Sealer",
+            "manufacturer": "3M",
+            "status": "success",
+            "sdsId": "68f8eed1bfb6e7e698eccceb"
+        }
+    ]
+}
+2025-10-22 20:18:29 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:18:29 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:18:29 [main] INFO  
+🔹 Processing row 27: 3M - car wash soap
+2025-10-22 20:18:34 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:18:34 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "3M-Car wash soap.pdf",
+            "productName": "Car wash soap",
+            "manufacturer": "3M",
+            "status": "success",
+            "sdsId": "68f8eed6bfb6e7e698ecccf0"
+        }
+    ]
+}
+2025-10-22 20:18:34 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:18:34 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:18:34 [main] INFO  
+🔹 Processing row 28: 3M - Cavity Wax Plus (08852)
+2025-10-22 20:18:40 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:18:40 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "3M-Cavity Wax Plus (08852).pdf",
+            "productName": "Cavity Wax Plus (08852)",
+            "manufacturer": "3M",
+            "status": "success",
+            "sdsId": "68f8eedcbfb6e7e698ecccf5"
+        }
+    ]
+}
+2025-10-22 20:18:40 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:18:40 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:18:40 [main] INFO  
+🔹 Processing row 29: 3M - CLEAN & SHINE
+2025-10-22 20:18:45 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:18:45 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "3M-CLEAN & SHINE.pdf",
+            "productName": "CLEAN & SHINE",
+            "manufacturer": "3M",
+            "status": "success",
+            "sdsId": "68f8eee1bfb6e7e698ecccfa"
+        }
+    ]
+}
+2025-10-22 20:18:45 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:18:45 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:18:45 [main] INFO  
+🔹 Processing row 30: 3M - clear chip guard
+2025-10-22 20:18:50 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:18:50 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "3M-Clear chip guard.pdf",
+            "productName": "Clear chip guard",
+            "manufacturer": "3M",
+            "status": "success",
+            "sdsId": "68f8eee6bfb6e7e698ecccff"
+        }
+    ]
+}
+2025-10-22 20:18:50 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:18:50 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:18:50 [main] INFO  
+🔹 Processing row 31: 3M - clear super silicone sealant
+2025-10-22 20:18:56 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:18:56 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "3M-Clear super silicone sealant.pdf",
+            "productName": "Clear super silicone sealant",
+            "manufacturer": "3M",
+            "status": "success",
+            "sdsId": "68f8eeecbfb6e7e698eccd04"
+        }
+    ]
+}
+2025-10-22 20:18:56 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:18:56 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:18:56 [main] INFO  
+🔹 Processing row 32: 3M - composite & metal bonding adhesive
+2025-10-22 20:19:00 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:19:00 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "3M-Composite & metal bonding adhesive.pdf",
+            "productName": "Composite & metal bonding adhesive",
+            "manufacturer": "3M",
+            "status": "success",
+            "sdsId": "68f8eef0bfb6e7e698eccd09"
+        }
+    ]
+}
+2025-10-22 20:19:00 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:19:00 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:19:00 [main] INFO  
+🔹 Processing row 33: 3M - copper anti seize
+2025-10-22 20:19:06 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:19:06 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "3M-Copper anti seize.pdf",
+            "productName": "Copper anti seize",
+            "manufacturer": "3M",
+            "status": "success",
+            "sdsId": "68f8eef6bfb6e7e698eccd0e"
+        }
+    ]
+}
+2025-10-22 20:19:06 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:19:06 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:19:06 [main] INFO  
+🔹 Processing row 34: 3M - cream hardener
+2025-10-22 20:19:11 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:19:11 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "3M-Cream hardener.pdf",
+            "productName": "Cream hardener",
+            "manufacturer": "3M",
+            "status": "success",
+            "sdsId": "68f8eefbbfb6e7e698eccd13"
+        }
+    ]
+}
+2025-10-22 20:19:11 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:19:11 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:19:11 [main] INFO  
+🔹 Processing row 35: 3M - EZ Sand Multi Purpose Repair Material (05887)
+2025-10-22 20:19:16 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:19:16 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "3M-EZ Sand Multi Purpose Repair Material (05887).pdf",
+            "productName": "EZ Sand Multi Purpose Repair Material (05887)",
+            "manufacturer": "3M",
+            "status": "success",
+            "sdsId": "68f8ef00bfb6e7e698eccd18"
+        }
+    ]
+}
+2025-10-22 20:19:16 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:19:16 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:19:16 [main] INFO  
+🔹 Processing row 36: 3M - Fast 'N Firm Seam Sealer
+2025-10-22 20:19:22 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:19:22 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "3M-Fast 'N Firm Seam Sealer.pdf",
+            "productName": "Fast 'N Firm Seam Sealer",
+            "manufacturer": "3M",
+            "status": "success",
+            "sdsId": "68f8ef06bfb6e7e698eccd1d"
+        }
+    ]
+}
+2025-10-22 20:19:22 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:19:22 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:19:22 [main] INFO  
+🔹 Processing row 37: 3M - fiishing material
+2025-10-22 20:19:27 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:19:27 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "3M-Fiishing material.pdf",
+            "productName": "Fiishing material",
+            "manufacturer": "3M",
+            "status": "success",
+            "sdsId": "68f8ef0bbfb6e7e698eccd22"
+        }
+    ]
+}
+2025-10-22 20:19:27 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:19:27 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:19:27 [main] INFO  
+🔹 Processing row 38: 3M - FINESSE-It
+2025-10-22 20:19:32 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:19:32 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "3M-FINESSE-It.pdf",
+            "productName": "FINESSE-It",
+            "manufacturer": "3M",
+            "status": "success",
+            "sdsId": "68f8ef10bfb6e7e698eccd27"
+        }
+    ]
+}
+2025-10-22 20:19:32 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:19:32 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:19:32 [main] INFO  
+🔹 Processing row 39: 3M - flexible body seam sealer
+2025-10-22 20:19:37 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:19:37 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "3M-Flexible body seam sealer.pdf",
+            "productName": "Flexible body seam sealer",
+            "manufacturer": "3M",
+            "status": "success",
+            "sdsId": "68f8ef15bfb6e7e698eccd2c"
+        }
+    ]
+}
+2025-10-22 20:19:37 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:19:37 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:19:37 [main] INFO  
+🔹 Processing row 40: 3M - Fuel Injection Cleaner
+2025-10-22 20:19:42 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:19:42 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "3M-Fuel Injection Cleaner.pdf",
+            "productName": "Fuel Injection Cleaner",
+            "manufacturer": "3M",
+            "status": "success",
+            "sdsId": "68f8ef1abfb6e7e698eccd31"
+        }
+    ]
+}
+2025-10-22 20:19:42 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:19:42 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:19:42 [main] INFO  
+🔹 Processing row 41: 3M - GENERAL ADHESIVE
+2025-10-22 20:19:47 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:19:47 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "3M-GENERAL ADHESIVE.pdf",
+            "productName": "GENERAL ADHESIVE",
+            "manufacturer": "3M",
+            "status": "success",
+            "sdsId": "68f8ef1fbfb6e7e698eccd36"
+        }
+    ]
+}
+2025-10-22 20:19:47 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:19:47 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:19:47 [main] INFO  
+🔹 Processing row 42: 3M - General Purpose Adhesive Cleaner (08984)
+2025-10-22 20:19:52 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:19:52 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "3M-General Purpose Adhesive Cleaner (08984).pdf",
+            "productName": "General Purpose Adhesive Cleaner (08984)",
+            "manufacturer": "3M",
+            "status": "success",
+            "sdsId": "68f8ef24bfb6e7e698eccd3b"
+        }
+    ]
+}
+2025-10-22 20:19:52 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:19:52 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:19:52 [main] INFO  
+🔹 Processing row 43: 3M - GLASS CLEANER
+2025-10-22 20:19:57 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:19:57 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "3M-GLASS CLEANER.pdf",
+            "productName": "GLASS CLEANER",
+            "manufacturer": "3M",
+            "status": "success",
+            "sdsId": "68f8ef29bfb6e7e698eccd40"
+        }
+    ]
+}
+2025-10-22 20:19:57 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:19:57 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:19:57 [main] INFO  
+🔹 Processing row 44: 3M - Hand Glaze
+2025-10-22 20:20:02 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:20:02 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "3M-Hand Glaze.pdf",
+            "productName": "Hand Glaze",
+            "manufacturer": "3M",
+            "status": "success",
+            "sdsId": "68f8ef2ebfb6e7e698eccd45"
+        }
+    ]
+}
+2025-10-22 20:20:02 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:20:02 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:20:02 [main] INFO  
+🔹 Processing row 45: 3M - headliner adhesive
+2025-10-22 20:20:07 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:20:07 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "3M-Headliner adhesive.pdf",
+            "productName": "Headliner adhesive",
+            "manufacturer": "3M",
+            "status": "success",
+            "sdsId": "68f8ef33bfb6e7e698eccd4a"
+        }
+    ]
+}
+2025-10-22 20:20:07 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:20:07 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:20:07 [main] INFO  
+🔹 Processing row 46: 3M - Heavy-Bodied Seam Sealer (08308)
+2025-10-22 20:20:13 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:20:13 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "3M-Heavy-Bodied Seam Sealer (08308).pdf",
+            "productName": "Heavy-Bodied Seam Sealer (08308)",
+            "manufacturer": "3M",
+            "status": "success",
+            "sdsId": "68f8ef39bfb6e7e698eccd4f"
+        }
+    ]
+}
+2025-10-22 20:20:13 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:20:13 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:20:13 [main] INFO  
+🔹 Processing row 47: 3M - high power brake cleaner
+2025-10-22 20:20:17 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:20:17 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "3M-High power brake cleaner.pdf",
+            "productName": "High power brake cleaner",
+            "manufacturer": "3M",
+            "status": "success",
+            "sdsId": "68f8ef3dbfb6e7e698eccd54"
+        }
+    ]
+}
+2025-10-22 20:20:17 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:20:17 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:20:17 [main] INFO  
+🔹 Processing row 48: 3M - high power spray gun cleaner
+2025-10-22 20:20:23 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:20:23 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "3M-High power spray gun cleaner.pdf",
+            "productName": "High power spray gun cleaner",
+            "manufacturer": "3M",
+            "status": "success",
+            "sdsId": "68f8ef43bfb6e7e698eccd59"
+        }
+    ]
+}
+2025-10-22 20:20:23 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:20:23 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:20:23 [main] INFO  
+🔹 Processing row 49: 3M - IMPACT RESISTANTSTRUCTURAL ADHESIVE
+2025-10-22 20:20:28 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:20:28 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "3M-IMPACT RESISTANTSTRUCTURAL ADHESIVE.pdf",
+            "productName": "IMPACT RESISTANTSTRUCTURAL ADHESIVE",
+            "manufacturer": "3M",
+            "status": "success",
+            "sdsId": "68f8ef48bfb6e7e698eccd5e"
+        }
+    ]
+}
+2025-10-22 20:20:28 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:20:28 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:20:28 [main] INFO  
+🔹 Processing row 50: 3M - Intake System Cleaner
+2025-10-22 20:20:33 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:20:33 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "3M-Intake System Cleaner.pdf",
+            "productName": "Intake System Cleaner",
+            "manufacturer": "3M",
+            "status": "success",
+            "sdsId": "68f8ef4dbfb6e7e698eccd63"
+        }
+    ]
+}
+2025-10-22 20:20:33 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:20:33 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:20:33 [main] INFO  
+✅ SDS processing complete.

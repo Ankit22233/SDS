@@ -1,0 +1,953 @@
+2025-10-22 20:35:03 [main] INFO  🔹 Processing Excel rows 151 to 200
+2025-10-22 20:35:05 [main] INFO  
+🔹 Processing row 151: AC Delco - Dex Cool Antifreeze
+2025-10-22 20:35:13 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:35:13 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Dex Cool Antifreeze.pdf",
+            "productName": "Dex Cool Antifreeze",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f2bdbfb6e7e698eccf6e"
+        }
+    ]
+}
+2025-10-22 20:35:14 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:35:14 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:35:14 [main] INFO  
+🔹 Processing row 152: AC Delco - DEX CVT Fluid
+2025-10-22 20:35:19 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:35:19 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-DEX CVT Fluid.pdf",
+            "productName": "DEX CVT Fluid",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f2c3bfb6e7e698eccf73"
+        }
+    ]
+}
+2025-10-22 20:35:19 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:35:19 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:35:19 [main] INFO  
+🔹 Processing row 153: AC Delco - Dex-Cool 50/50 Antifreeze
+2025-10-22 20:35:24 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:35:24 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "50 Antifreeze.pdf",
+            "productName": "Dex-Cool 50/50 Antifreeze",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f2c8bfb6e7e698eccf78"
+        }
+    ]
+}
+2025-10-22 20:35:24 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:35:24 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:35:24 [main] INFO  
+🔹 Processing row 154: AC DELCO - DEX-COOL EXTENDED LIFE
+2025-10-22 20:35:31 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:35:31 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC DELCO-DEX-COOL EXTENDED LIFE.pdf",
+            "productName": "DEX-COOL EXTENDED LIFE",
+            "manufacturer": "AC DELCO",
+            "status": "success",
+            "sdsId": "68f8f2cfbfb6e7e698eccf7d"
+        }
+    ]
+}
+2025-10-22 20:35:31 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:35:31 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:35:31 [main] INFO  
+🔹 Processing row 155: AC Delco - Dexron HP
+2025-10-22 20:35:36 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:35:36 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Dexron HP.pdf",
+            "productName": "Dexron HP",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f2d4bfb6e7e698eccf82"
+        }
+    ]
+}
+2025-10-22 20:35:36 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:35:36 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:35:36 [main] INFO  
+🔹 Processing row 156: AC Delco - Dexron LV
+2025-10-22 20:35:41 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:35:41 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Dexron LV.pdf",
+            "productName": "Dexron LV",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f2d9bfb6e7e698eccf87"
+        }
+    ]
+}
+2025-10-22 20:35:41 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:35:41 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:35:41 [main] INFO  
+🔹 Processing row 157: AC Delco - Dexron LV ATF
+2025-10-22 20:35:46 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:35:46 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Dexron LV ATF.pdf",
+            "productName": "Dexron LV ATF",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f2debfb6e7e698eccf8c"
+        }
+    ]
+}
+2025-10-22 20:35:46 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:35:46 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:35:46 [main] INFO  
+🔹 Processing row 158: AC Delco - Dexron ULV
+2025-10-22 20:35:51 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:35:51 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Dexron ULV.pdf",
+            "productName": "Dexron ULV",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f2e3bfb6e7e698eccf91"
+        }
+    ]
+}
+2025-10-22 20:35:51 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:35:51 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:35:51 [main] INFO  
+🔹 Processing row 159: AC Delco - Dexron ULV ATF
+2025-10-22 20:35:57 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:35:57 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Dexron ULV ATF.pdf",
+            "productName": "Dexron ULV ATF",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f2e9bfb6e7e698eccf96"
+        }
+    ]
+}
+2025-10-22 20:35:57 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:35:57 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:35:57 [main] INFO  
+🔹 Processing row 160: AC Delco - Dexron VI
+2025-10-22 20:36:04 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:36:04 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Dexron VI.pdf",
+            "productName": "Dexron VI",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f2f0bfb6e7e698eccf9b"
+        }
+    ]
+}
+2025-10-22 20:36:04 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:36:04 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:36:04 [main] INFO  
+🔹 Processing row 161: AC Delco - Dexron VI ATF
+2025-10-22 20:36:08 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:36:08 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Dexron VI ATF.pdf",
+            "productName": "Dexron VI ATF",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f2f4bfb6e7e698eccfa0"
+        }
+    ]
+}
+2025-10-22 20:36:08 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:36:08 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:36:08 [main] INFO  
+🔹 Processing row 162: AC Delco - dielectric lubricant
+2025-10-22 20:36:15 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:36:15 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Dielectric lubricant.pdf",
+            "productName": "Dielectric lubricant",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f2fbbfb6e7e698eccfa5"
+        }
+    ]
+}
+2025-10-22 20:36:15 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:36:15 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:36:15 [main] INFO  
+🔹 Processing row 163: AC Delco - dielectric silicone grease
+2025-10-22 20:36:20 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:36:20 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Dielectric silicone grease.pdf",
+            "productName": "Dielectric silicone grease",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f300bfb6e7e698eccfaa"
+        }
+    ]
+}
+2025-10-22 20:36:20 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:36:20 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:36:20 [main] INFO  
+🔹 Processing row 164: AC DELCO - DIESEL EXHAUST FLUID
+2025-10-22 20:36:25 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:36:25 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC DELCO-DIESEL EXHAUST FLUID.pdf",
+            "productName": "DIESEL EXHAUST FLUID",
+            "manufacturer": "AC DELCO",
+            "status": "success",
+            "sdsId": "68f8f305bfb6e7e698eccfaf"
+        }
+    ]
+}
+2025-10-22 20:36:25 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:36:25 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:36:25 [main] INFO  
+🔹 Processing row 165: AC Delco - diesel fuel maintenance additive
+2025-10-22 20:36:31 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:36:31 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Diesel fuel maintenance additive.pdf",
+            "productName": "Diesel fuel maintenance additive",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f30bbfb6e7e698eccfb4"
+        }
+    ]
+}
+2025-10-22 20:36:31 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:36:31 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:36:31 [main] INFO  
+🔹 Processing row 166: AC Delco - dilectric lube
+2025-10-22 20:36:36 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:36:36 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Dilectric lube.pdf",
+            "productName": "Dilectric lube",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f310bfb6e7e698eccfb9"
+        }
+    ]
+}
+2025-10-22 20:36:36 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:36:36 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:36:36 [main] INFO  
+🔹 Processing row 167: AC Delco - disc wheel bearing grease
+2025-10-22 20:36:42 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:36:42 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Disc wheel bearing grease.pdf",
+            "productName": "Disc wheel bearing grease",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f316bfb6e7e698eccfbe"
+        }
+    ]
+}
+2025-10-22 20:36:42 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:36:42 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:36:42 [main] INFO  
+🔹 Processing row 168: AC Delco - DOT 3 brake fluid
+2025-10-22 20:36:48 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:36:48 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-DOT 3 brake fluid.pdf",
+            "productName": "DOT 3 brake fluid",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f31cbfb6e7e698eccfc3"
+        }
+    ]
+}
+2025-10-22 20:36:48 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:36:48 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:36:48 [main] INFO  
+🔹 Processing row 169: AC Delco - DOT 4
+2025-10-22 20:36:58 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:36:58 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-DOT 4.pdf",
+            "productName": "DOT 4",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f326bfb6e7e698eccfc8"
+        }
+    ]
+}
+2025-10-22 20:36:58 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:36:58 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:36:58 [main] INFO  
+🔹 Processing row 170: AC Delco - DOT 4 brake & clutch
+2025-10-22 20:37:08 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:37:08 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-DOT 4 brake & clutch.pdf",
+            "productName": "DOT 4 brake & clutch",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f330bfb6e7e698eccfcd"
+        }
+    ]
+}
+2025-10-22 20:37:08 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:37:08 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:37:08 [main] INFO  
+🔹 Processing row 171: AC Delco - DOT 4 Brake fluid
+2025-10-22 20:37:18 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:37:18 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-DOT 4 Brake fluid.pdf",
+            "productName": "DOT 4 Brake fluid",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f33abfb6e7e698eccfd2"
+        }
+    ]
+}
+2025-10-22 20:37:18 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:37:18 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:37:18 [main] INFO  
+🔹 Processing row 172: AC Delco - engine sealant
+2025-10-22 20:37:30 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:37:30 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Engine sealant.pdf",
+            "productName": "Engine sealant",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f346bfb6e7e698eccfd7"
+        }
+    ]
+}
+2025-10-22 20:37:30 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:37:30 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:37:30 [main] INFO  
+🔹 Processing row 173: AC Delco - EOS assembly
+2025-10-22 20:37:35 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:37:35 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-EOS assembly.pdf",
+            "productName": "EOS assembly",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f34bbfb6e7e698eccfdc"
+        }
+    ]
+}
+2025-10-22 20:37:35 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:37:35 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:37:35 [main] INFO  
+🔹 Processing row 174: AC Delco - EOS Assembly lubricant
+2025-10-22 20:37:41 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:37:41 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-EOS Assembly lubricant.pdf",
+            "productName": "EOS Assembly lubricant",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f351bfb6e7e698eccfe1"
+        }
+    ]
+}
+2025-10-22 20:37:41 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:37:41 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:37:41 [main] INFO  
+🔹 Processing row 175: AC Delco - ethanol shield fuel stabilizer
+2025-10-22 20:37:47 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:37:47 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Ethanol shield fuel stabilizer.pdf",
+            "productName": "Ethanol shield fuel stabilizer",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f357bfb6e7e698eccfe6"
+        }
+    ]
+}
+2025-10-22 20:37:47 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:37:47 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:37:47 [main] INFO  
+🔹 Processing row 176: AC Delco - extended life coolant
+2025-10-22 20:37:52 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:37:52 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Extended life coolant.pdf",
+            "productName": "Extended life coolant",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f35cbfb6e7e698eccfeb"
+        }
+    ]
+}
+2025-10-22 20:37:52 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:37:52 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:37:52 [main] INFO  
+🔹 Processing row 177: AC Delco - Fluorescent dye
+2025-10-22 20:37:57 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:37:57 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Fluorescent dye.pdf",
+            "productName": "Fluorescent dye",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f361bfb6e7e698eccff0"
+        }
+    ]
+}
+2025-10-22 20:37:57 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:37:57 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:37:57 [main] INFO  
+🔹 Processing row 178: AC Delco - fuel system cleaner
+2025-10-22 20:38:03 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:38:03 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Fuel system cleaner.pdf",
+            "productName": "Fuel system cleaner",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f367bfb6e7e698eccff5"
+        }
+    ]
+}
+2025-10-22 20:38:03 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:38:03 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:38:03 [main] INFO  
+🔹 Processing row 179: AC Delco - fuel system treatment + diesel
+2025-10-22 20:38:17 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:38:17 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Fuel system treatment + diesel.pdf",
+            "productName": "Fuel system treatment + diesel",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f375bfb6e7e698eccffa"
+        }
+    ]
+}
+2025-10-22 20:38:17 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:38:17 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:38:17 [main] INFO  
+🔹 Processing row 180: AC Delco - fuel system treatment plus diesel
+2025-10-22 20:38:36 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:38:36 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Fuel system treatment plus diesel.pdf",
+            "productName": "Fuel system treatment plus diesel",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f388bfb6e7e698eccfff"
+        }
+    ]
+}
+2025-10-22 20:38:36 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:38:36 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:38:36 [main] INFO  
+🔹 Processing row 181: AC Delco - fuel system treatment plus gasoline
+2025-10-22 20:38:44 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:38:44 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Fuel system treatment plus gasoline.pdf",
+            "productName": "Fuel system treatment plus gasoline",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f390bfb6e7e698ecd004"
+        }
+    ]
+}
+2025-10-22 20:38:44 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:38:44 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:38:44 [main] INFO  
+🔹 Processing row 182: AC Delco - fuel system treatment plus stabilizer
+2025-10-22 20:38:50 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:38:50 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Fuel system treatment plus stabilizer.pdf",
+            "productName": "Fuel system treatment plus stabilizer",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f396bfb6e7e698ecd009"
+        }
+    ]
+}
+2025-10-22 20:38:50 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:38:50 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:38:50 [main] INFO  
+🔹 Processing row 183: AC Delco - gasket maker
+2025-10-22 20:38:59 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:38:59 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Gasket maker.pdf",
+            "productName": "Gasket maker",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f39fbfb6e7e698ecd00e"
+        }
+    ]
+}
+2025-10-22 20:38:59 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:38:59 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:38:59 [main] INFO  
+🔹 Processing row 184: AC Delco - Gasket sealant
+2025-10-22 20:39:06 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:39:06 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Gasket sealant.pdf",
+            "productName": "Gasket sealant",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f3a6bfb6e7e698ecd013"
+        }
+    ]
+}
+2025-10-22 20:39:06 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:39:06 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:39:06 [main] INFO  
+🔹 Processing row 185: AC Delco - grease
+2025-10-22 20:39:14 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:39:14 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Grease.pdf",
+            "productName": "Grease",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f3aebfb6e7e698ecd018"
+        }
+    ]
+}
+2025-10-22 20:39:14 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:39:14 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:39:14 [main] INFO  
+🔹 Processing row 186: AC Delco - HPCVT fluid
+2025-10-22 20:39:25 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:39:25 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-HPCVT fluid.pdf",
+            "productName": "HPCVT fluid",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f3b9bfb6e7e698ecd01d"
+        }
+    ]
+}
+2025-10-22 20:39:25 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:39:25 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:39:25 [main] INFO  
+🔹 Processing row 187: AC Delco - hydraulic fluid
+2025-10-22 20:39:31 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:39:31 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Hydraulic fluid.pdf",
+            "productName": "Hydraulic fluid",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f3bfbfb6e7e698ecd022"
+        }
+    ]
+}
+2025-10-22 20:39:31 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:39:31 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:39:31 [main] INFO  
+🔹 Processing row 188: AC Delco - Ibiz car wax
+2025-10-22 20:39:39 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:39:39 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Ibiz car wax.pdf",
+            "productName": "Ibiz car wax",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f3c7bfb6e7e698ecd027"
+        }
+    ]
+}
+2025-10-22 20:39:39 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:39:39 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:39:39 [main] INFO  
+🔹 Processing row 189: AC Delco - lacquer touch up paint
+2025-10-22 20:39:51 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:39:51 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Lacquer touch up paint.pdf",
+            "productName": "Lacquer touch up paint",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f3d3bfb6e7e698ecd02c"
+        }
+    ]
+}
+2025-10-22 20:39:51 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:39:51 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:39:51 [main] INFO  
+🔹 Processing row 190: AC Delco - leather & vinyl conditioner
+2025-10-22 20:39:58 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:39:58 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Leather & vinyl conditioner.pdf",
+            "productName": "Leather & vinyl conditioner",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f3dabfb6e7e698ecd031"
+        }
+    ]
+}
+2025-10-22 20:39:58 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:39:58 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:39:58 [main] INFO  
+🔹 Processing row 191: AC DELCO - LIMITED SLIP AXLE
+2025-10-22 20:40:04 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:40:04 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC DELCO-LIMITED SLIP AXLE.pdf",
+            "productName": "LIMITED SLIP AXLE",
+            "manufacturer": "AC DELCO",
+            "status": "success",
+            "sdsId": "68f8f3e0bfb6e7e698ecd036"
+        }
+    ]
+}
+2025-10-22 20:40:04 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:40:04 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:40:04 [main] INFO  
+🔹 Processing row 192: AC Delco - limited slip axle lubricant additive
+2025-10-22 20:40:09 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:40:09 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Limited slip axle lubricant additive.pdf",
+            "productName": "Limited slip axle lubricant additive",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f3e5bfb6e7e698ecd03b"
+        }
+    ]
+}
+2025-10-22 20:40:09 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:40:09 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:40:09 [main] INFO  
+🔹 Processing row 193: AC Delco - M-77 paste
+2025-10-22 20:40:18 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:40:18 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-M-77 paste.pdf",
+            "productName": "M-77 paste",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f3eebfb6e7e698ecd040"
+        }
+    ]
+}
+2025-10-22 20:40:18 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:40:18 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:40:18 [main] INFO  
+🔹 Processing row 194: AC Delco - Manual Transmission Flush
+2025-10-22 20:40:24 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:40:24 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Manual Transmission Flush.pdf",
+            "productName": "Manual Transmission Flush",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f3f4bfb6e7e698ecd045"
+        }
+    ]
+}
+2025-10-22 20:40:24 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:40:24 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:40:24 [main] INFO  
+🔹 Processing row 195: AC Delco - Metal bonding adhesive
+2025-10-22 20:40:33 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:40:33 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Metal bonding adhesive.pdf",
+            "productName": "Metal bonding adhesive",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f3fdbfb6e7e698ecd04a"
+        }
+    ]
+}
+2025-10-22 20:40:33 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:40:33 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:40:33 [main] INFO  
+🔹 Processing row 196: AC Delco - mirror adhesive
+2025-10-22 20:40:42 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:40:42 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Mirror adhesive.pdf",
+            "productName": "Mirror adhesive",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f406bfb6e7e698ecd04f"
+        }
+    ]
+}
+2025-10-22 20:40:42 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:40:42 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:40:42 [main] INFO  
+🔹 Processing row 197: AC Delco - multi purpose cleaner
+2025-10-22 20:40:47 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:40:47 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Multi purpose cleaner.pdf",
+            "productName": "Multi purpose cleaner",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f40bbfb6e7e698ecd054"
+        }
+    ]
+}
+2025-10-22 20:40:47 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:40:47 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:40:47 [main] INFO  
+🔹 Processing row 198: AC Delco - nickel anti-seize lubricant
+2025-10-22 20:40:55 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:40:55 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Nickel anti-seize lubricant.pdf",
+            "productName": "Nickel anti-seize lubricant",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f413bfb6e7e698ecd059"
+        }
+    ]
+}
+2025-10-22 20:40:55 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:40:55 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:40:55 [main] INFO  
+🔹 Processing row 199: AC Delco - Odor eliminator
+2025-10-22 20:41:02 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:41:02 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Odor eliminator.pdf",
+            "productName": "Odor eliminator",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f41abfb6e7e698ecd05e"
+        }
+    ]
+}
+2025-10-22 20:41:02 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:41:02 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:41:02 [main] INFO  
+🔹 Processing row 200: AC Delco - Optikleen
+2025-10-22 20:41:10 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:41:10 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Optikleen.pdf",
+            "productName": "Optikleen",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f422bfb6e7e698ecd063"
+        }
+    ]
+}
+2025-10-22 20:41:10 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:41:10 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:41:10 [main] INFO  
+✅ SDS processing complete.

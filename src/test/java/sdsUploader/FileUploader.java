@@ -10,7 +10,7 @@ import static io.restassured.RestAssured.given;
 public class FileUploader {
 
     public static Map<String, String> uploadFile(File file, String token) {
-        RestAssured.baseURI = "https://dev.cciapp.net";
+        RestAssured.baseURI = "https://uat.cciapp.net";
 
         System.out.println("📤 Uploading file: " + file.getName());
 

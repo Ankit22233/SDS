@@ -1,0 +1,1871 @@
+2025-10-22 21:11:09 [main] INFO  🔹 Processing Excel rows 401 to 500
+2025-10-22 21:11:10 [main] INFO  
+🔹 Processing row 401: Bar's Leaks - Radiator 10 minute flush
+2025-10-22 21:11:19 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:11:19 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Bar's Leaks-Radiator 10 minute flush.pdf",
+            "productName": "Radiator 10 minute flush",
+            "manufacturer": "Bar's Leaks",
+            "status": "success",
+            "sdsId": "68f8fb33bfb6e7e698ecd461"
+        }
+    ]
+}
+2025-10-22 21:11:19 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:11:19 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:11:19 [main] INFO  
+🔹 Processing row 402: Barkeepers Friend - hard surface cleaner
+2025-10-22 21:11:26 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:11:26 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Barkeepers Friend-Hard surface cleaner.pdf",
+            "productName": "Hard surface cleaner",
+            "manufacturer": "Barkeepers Friend",
+            "status": "success",
+            "sdsId": "68f8fb39bfb6e7e698ecd466"
+        }
+    ]
+}
+2025-10-22 21:11:26 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:11:26 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:11:26 [main] INFO  
+🔹 Processing row 403: Barnes - battery cleaner & protector
+2025-10-22 21:11:31 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:11:31 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Barnes-Battery cleaner & protector.pdf",
+            "productName": "Battery cleaner & protector",
+            "manufacturer": "Barnes",
+            "status": "success",
+            "sdsId": "68f8fb3ebfb6e7e698ecd46b"
+        }
+    ]
+}
+2025-10-22 21:11:31 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:11:31 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:11:31 [main] INFO  
+🔹 Processing row 404: Barnes - clear gel lube
+2025-10-22 21:11:38 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:11:38 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Barnes-Clear gel lube.pdf",
+            "productName": "Clear gel lube",
+            "manufacturer": "Barnes",
+            "status": "success",
+            "sdsId": "68f8fb45bfb6e7e698ecd470"
+        }
+    ]
+}
+2025-10-22 21:11:38 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:11:38 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:11:38 [main] INFO  
+🔹 Processing row 405: Barnes - Dura Lube white grease
+2025-10-22 21:11:44 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:11:44 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Barnes-Dura Lube white grease.pdf",
+            "productName": "Dura Lube white grease",
+            "manufacturer": "Barnes",
+            "status": "success",
+            "sdsId": "68f8fb4cbfb6e7e698ecd475"
+        }
+    ]
+}
+2025-10-22 21:11:44 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:11:44 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:11:44 [main] INFO  
+🔹 Processing row 406: Barnes - heavy duty silicone lube
+2025-10-22 21:11:51 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:11:51 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Barnes-Heavy duty silicone lube.pdf",
+            "productName": "Heavy duty silicone lube",
+            "manufacturer": "Barnes",
+            "status": "success",
+            "sdsId": "68f8fb52bfb6e7e698ecd47a"
+        }
+    ]
+}
+2025-10-22 21:11:51 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:11:51 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:11:51 [main] INFO  
+🔹 Processing row 407: Barnes - Loosen-It
+2025-10-22 21:11:57 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:11:57 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Barnes-Loosen-It.pdf",
+            "productName": "Loosen-It",
+            "manufacturer": "Barnes",
+            "status": "success",
+            "sdsId": "68f8fb59bfb6e7e698ecd47f"
+        }
+    ]
+}
+2025-10-22 21:11:57 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:11:57 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:11:57 [main] INFO  
+🔹 Processing row 408: Barnes - RTV Silicone
+2025-10-22 21:12:02 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:12:02 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Barnes-RTV Silicone.pdf",
+            "productName": "RTV Silicone",
+            "manufacturer": "Barnes",
+            "status": "success",
+            "sdsId": "68f8fb5ebfb6e7e698ecd484"
+        }
+    ]
+}
+2025-10-22 21:12:02 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:12:02 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:12:02 [main] INFO  
+🔹 Processing row 409: Barnes - white lithium
+2025-10-22 21:12:09 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:12:09 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Barnes-White lithium.pdf",
+            "productName": "White lithium",
+            "manufacturer": "Barnes",
+            "status": "success",
+            "sdsId": "68f8fb65bfb6e7e698ecd489"
+        }
+    ]
+}
+2025-10-22 21:12:09 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:12:09 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:12:09 [main] INFO  
+🔹 Processing row 410: Barnes Distribution - white spray grease
+2025-10-22 21:12:15 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:12:15 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Barnes Distribution-White spray grease.pdf",
+            "productName": "White spray grease",
+            "manufacturer": "Barnes Distribution",
+            "status": "success",
+            "sdsId": "68f8fb6bbfb6e7e698ecd48e"
+        }
+    ]
+}
+2025-10-22 21:12:15 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:12:15 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:12:15 [main] INFO  
+🔹 Processing row 411: Barr - Carpet & upholstery spotter
+2025-10-22 21:12:22 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:12:22 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Barr-Carpet & upholstery spotter.pdf",
+            "productName": "Carpet & upholstery spotter",
+            "manufacturer": "Barr",
+            "status": "success",
+            "sdsId": "68f8fb72bfb6e7e698ecd493"
+        }
+    ]
+}
+2025-10-22 21:12:22 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:12:22 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:12:22 [main] INFO  
+🔹 Processing row 412: Barr - Extra Duty Carpet and Upholstery Spotter
+2025-10-22 21:12:29 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:12:29 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Barr-Extra Duty Carpet and Upholstery Spotter.pdf",
+            "productName": "Extra Duty Carpet and Upholstery Spotter",
+            "manufacturer": "Barr",
+            "status": "success",
+            "sdsId": "68f8fb79bfb6e7e698ecd498"
+        }
+    ]
+}
+2025-10-22 21:12:29 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:12:29 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:12:29 [main] INFO  
+🔹 Processing row 413: Barr - extra duty spotter
+2025-10-22 21:12:29 [main] WARN  ⚠️ Download failed for row 413
+2025-10-22 21:12:29 [main] INFO  
+🔹 Processing row 414: Barr - Quick Shine
+2025-10-22 21:12:35 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:12:35 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Barr-Quick Shine.pdf",
+            "productName": "Quick Shine",
+            "manufacturer": "Barr",
+            "status": "success",
+            "sdsId": "68f8fb7fbfb6e7e698ecd49d"
+        }
+    ]
+}
+2025-10-22 21:12:35 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:12:35 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:12:35 [main] INFO  
+🔹 Processing row 415: Barr - spray & shine
+2025-10-22 21:12:42 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:12:42 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Barr-Spray & shine.pdf",
+            "productName": "Spray & shine",
+            "manufacturer": "Barr",
+            "status": "success",
+            "sdsId": "68f8fb86bfb6e7e698ecd4a2"
+        }
+    ]
+}
+2025-10-22 21:12:42 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:12:42 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:12:42 [main] INFO  
+🔹 Processing row 416: Battery Acid - Battery acid
+2025-10-22 21:12:49 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:12:49 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Battery Acid-Battery acid.pdf",
+            "productName": "Battery acid",
+            "manufacturer": "Battery Acid",
+            "status": "success",
+            "sdsId": "68f8fb8dbfb6e7e698ecd4a7"
+        }
+    ]
+}
+2025-10-22 21:12:49 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:12:49 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:12:49 [main] INFO  
+🔹 Processing row 417: Bengal - roach spray
+2025-10-22 21:12:55 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:12:55 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Bengal-Roach spray.pdf",
+            "productName": "Roach spray",
+            "manufacturer": "Bengal",
+            "status": "success",
+            "sdsId": "68f8fb93bfb6e7e698ecd4ac"
+        }
+    ]
+}
+2025-10-22 21:12:55 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:12:55 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:12:55 [main] INFO  
+🔹 Processing row 418: Benzomatic - Benzomatic propane
+2025-10-22 21:13:04 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:13:04 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Benzomatic-Benzomatic propane.pdf",
+            "productName": "Benzomatic propane",
+            "manufacturer": "Benzomatic",
+            "status": "success",
+            "sdsId": "68f8fb9cbfb6e7e698ecd4b1"
+        }
+    ]
+}
+2025-10-22 21:13:04 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:13:04 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:13:04 [main] INFO  
+🔹 Processing row 419: Benzomatic - butane
+2025-10-22 21:13:08 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:13:08 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Benzomatic-Butane.pdf",
+            "productName": "Butane",
+            "manufacturer": "Benzomatic",
+            "status": "success",
+            "sdsId": "68f8fba0bfb6e7e698ecd4b6"
+        }
+    ]
+}
+2025-10-22 21:13:08 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:13:08 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:13:08 [main] INFO  
+🔹 Processing row 420: Benzomatic - camping gas
+2025-10-22 21:13:08 [main] WARN  ⚠️ Download failed for row 420
+2025-10-22 21:13:08 [main] INFO  
+🔹 Processing row 421: Benzomatic - Oxygen
+2025-10-22 21:13:13 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:13:13 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Benzomatic-Oxygen.pdf",
+            "productName": "Oxygen",
+            "manufacturer": "Benzomatic",
+            "status": "success",
+            "sdsId": "68f8fba5bfb6e7e698ecd4bb"
+        }
+    ]
+}
+2025-10-22 21:13:13 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:13:13 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:13:13 [main] INFO  
+🔹 Processing row 422: Benzomatic - propane
+2025-10-22 21:13:23 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:13:23 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Benzomatic-Propane.pdf",
+            "productName": "Propane",
+            "manufacturer": "Benzomatic",
+            "status": "success",
+            "sdsId": "68f8fbafbfb6e7e698ecd4c0"
+        }
+    ]
+}
+2025-10-22 21:13:23 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:13:23 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:13:23 [main] INFO  
+🔹 Processing row 423: Berkbile - super cleaner
+2025-10-22 21:13:29 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:13:29 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Berkbile-Super cleaner.pdf",
+            "productName": "Super cleaner",
+            "manufacturer": "Berkbile",
+            "status": "success",
+            "sdsId": "68f8fbb5bfb6e7e698ecd4c5"
+        }
+    ]
+}
+2025-10-22 21:13:29 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:13:29 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:13:29 [main] INFO  
+🔹 Processing row 424: Berkebile - Clean Brake
+2025-10-22 21:13:36 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:13:36 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Berkebile-Clean Brake.pdf",
+            "productName": "Clean Brake",
+            "manufacturer": "Berkebile",
+            "status": "success",
+            "sdsId": "68f8fbbcbfb6e7e698ecd4ca"
+        }
+    ]
+}
+2025-10-22 21:13:36 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:13:36 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:13:36 [main] INFO  
+🔹 Processing row 425: Berkebile - electric contact point cleaner
+2025-10-22 21:13:42 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:13:42 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Berkebile-Electric contact point cleaner.pdf",
+            "productName": "Electric contact point cleaner",
+            "manufacturer": "Berkebile",
+            "status": "success",
+            "sdsId": "68f8fbc2bfb6e7e698ecd4cf"
+        }
+    ]
+}
+2025-10-22 21:13:42 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:13:42 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:13:42 [main] INFO  
+🔹 Processing row 426: Berkebile - gum cutter
+2025-10-22 21:13:50 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:13:50 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Berkebile-Gum cutter.pdf",
+            "productName": "Gum cutter",
+            "manufacturer": "Berkebile",
+            "status": "success",
+            "sdsId": "68f8fbcabfb6e7e698ecd4d4"
+        }
+    ]
+}
+2025-10-22 21:13:50 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:13:50 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:13:50 [main] INFO  
+🔹 Processing row 427: Berryman - chem-dip carburetor parts cleaner
+2025-10-22 21:13:56 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:13:56 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Berryman-Chem-dip carburetor parts cleaner.pdf",
+            "productName": "Chem-dip carburetor parts cleaner",
+            "manufacturer": "Berryman",
+            "status": "success",
+            "sdsId": "68f8fbd0bfb6e7e698ecd4d9"
+        }
+    ]
+}
+2025-10-22 21:13:56 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:13:56 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:13:56 [main] INFO  
+🔹 Processing row 428: Berryman - Professional Chem-Dip Carburetor and Parts Cleaner
+2025-10-22 21:14:02 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:14:02 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Berryman-Professional Chem-Dip Carburetor and Parts Cleaner.pdf",
+            "productName": "Professional Chem-Dip Carburetor and Parts Cleaner",
+            "manufacturer": "Berryman",
+            "status": "success",
+            "sdsId": "68f8fbd5bfb6e7e698ecd4de"
+        }
+    ]
+}
+2025-10-22 21:14:02 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:14:02 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:14:02 [main] INFO  
+🔹 Processing row 429: Betco - Ultra 2000
+2025-10-22 21:14:11 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:14:11 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Betco-Ultra 2000.pdf",
+            "productName": "Ultra 2000",
+            "manufacturer": "Betco",
+            "status": "success",
+            "sdsId": "68f8fbdfbfb6e7e698ecd4e3"
+        }
+    ]
+}
+2025-10-22 21:14:11 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:14:11 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:14:11 [main] INFO  
+🔹 Processing row 430: BG - 106
+2025-10-22 21:14:16 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:14:16 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-106.pdf",
+            "productName": "106",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fbe4bfb6e7e698ecd4e8"
+        }
+    ]
+}
+2025-10-22 21:14:16 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:14:16 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:14:16 [main] INFO  
+🔹 Processing row 431: BG - 109
+2025-10-22 21:14:22 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:14:22 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-109.pdf",
+            "productName": "109",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fbeabfb6e7e698ecd4ed"
+        }
+    ]
+}
+2025-10-22 21:14:22 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:14:22 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:14:22 [main] INFO  
+🔹 Processing row 432: BG - 115
+2025-10-22 21:14:27 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:14:27 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-115.pdf",
+            "productName": "115",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fbefbfb6e7e698ecd4f2"
+        }
+    ]
+}
+2025-10-22 21:14:27 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:14:27 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:14:27 [main] INFO  
+🔹 Processing row 433: BG - 206
+2025-10-22 21:14:33 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:14:33 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-206.pdf",
+            "productName": "206",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fbf5bfb6e7e698ecd4f7"
+        }
+    ]
+}
+2025-10-22 21:14:33 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:14:33 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:14:33 [main] INFO  
+🔹 Processing row 434: BG - 210
+2025-10-22 21:14:38 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:14:38 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-210.pdf",
+            "productName": "210",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fbfabfb6e7e698ecd4fc"
+        }
+    ]
+}
+2025-10-22 21:14:38 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:14:38 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:14:38 [main] INFO  
+🔹 Processing row 435: BG - 245
+2025-10-22 21:14:44 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:14:44 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-245.pdf",
+            "productName": "245",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fc00bfb6e7e698ecd501"
+        }
+    ]
+}
+2025-10-22 21:14:44 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:14:44 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:14:44 [main] INFO  
+🔹 Processing row 436: BG - 310
+2025-10-22 21:14:50 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:14:50 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-310.pdf",
+            "productName": "310",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fc06bfb6e7e698ecd506"
+        }
+    ]
+}
+2025-10-22 21:14:50 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:14:50 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:14:50 [main] INFO  
+🔹 Processing row 437: BG - 403
+2025-10-22 21:14:57 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:14:57 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-403.pdf",
+            "productName": "403",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fc0dbfb6e7e698ecd50b"
+        }
+    ]
+}
+2025-10-22 21:14:57 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:14:57 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:14:57 [main] INFO  
+🔹 Processing row 438: BG - 540
+2025-10-22 21:15:03 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:15:03 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-540.pdf",
+            "productName": "540",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fc13bfb6e7e698ecd510"
+        }
+    ]
+}
+2025-10-22 21:15:03 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:15:03 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:15:03 [main] INFO  
+🔹 Processing row 439: BG - 546
+2025-10-22 21:15:08 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:15:08 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-546.pdf",
+            "productName": "546",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fc18bfb6e7e698ecd515"
+        }
+    ]
+}
+2025-10-22 21:15:08 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:15:08 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:15:08 [main] INFO  
+🔹 Processing row 440: BG - 20811
+2025-10-22 21:15:14 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:15:14 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-20811.pdf",
+            "productName": "20811",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fc1ebfb6e7e698ecd51a"
+        }
+    ]
+}
+2025-10-22 21:15:14 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:15:14 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:15:14 [main] INFO  
+🔹 Processing row 441: BG - 79232
+2025-10-22 21:15:19 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:15:19 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-79232.pdf",
+            "productName": "79232",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fc23bfb6e7e698ecd51f"
+        }
+    ]
+}
+2025-10-22 21:15:19 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:15:19 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:15:19 [main] INFO  
+🔹 Processing row 442: BG - 79264
+2025-10-22 21:15:24 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:15:24 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-79264.pdf",
+            "productName": "79264",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fc28bfb6e7e698ecd524"
+        }
+    ]
+}
+2025-10-22 21:15:24 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:15:24 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:15:24 [main] INFO  
+🔹 Processing row 443: BG - in Force
+2025-10-22 21:15:30 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:15:30 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-In Force.pdf",
+            "productName": "In Force",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fc2dbfb6e7e698ecd529"
+        }
+    ]
+}
+2025-10-22 21:15:30 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:15:30 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:15:30 [main] INFO  
+🔹 Processing row 444: BG - 109 Compression restoration
+2025-10-22 21:15:34 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:15:34 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-109 Compression restoration.pdf",
+            "productName": "109 Compression restoration",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fc32bfb6e7e698ecd52e"
+        }
+    ]
+}
+2025-10-22 21:15:34 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:15:34 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:15:34 [main] INFO  
+🔹 Processing row 445: BG - 11232 Diesel Oil Conditioner
+2025-10-22 21:15:39 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:15:39 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-11232 Diesel Oil Conditioner.pdf",
+            "productName": "11232 Diesel Oil Conditioner",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fc37bfb6e7e698ecd533"
+        }
+    ]
+}
+2025-10-22 21:15:39 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:15:39 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:15:39 [main] INFO  
+🔹 Processing row 446: BG - 245 Diesel Fuel Cleaner
+2025-10-22 21:15:44 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:15:44 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-245 Diesel Fuel Cleaner.pdf",
+            "productName": "245 Diesel Fuel Cleaner",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fc3cbfb6e7e698ecd538"
+        }
+    ]
+}
+2025-10-22 21:15:44 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:15:44 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:15:44 [main] INFO  
+🔹 Processing row 447: BG - 310 ATC Plus
+2025-10-22 21:15:49 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:15:49 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-310 ATC Plus.pdf",
+            "productName": "310 ATC Plus",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fc41bfb6e7e698ecd53d"
+        }
+    ]
+}
+2025-10-22 21:15:49 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:15:49 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:15:49 [main] INFO  
+🔹 Processing row 448: BG - 403  Brake cleaner
+2025-10-22 21:15:54 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:15:54 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-403  Brake cleaner.pdf",
+            "productName": "403  Brake cleaner",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fc46bfb6e7e698ecd542"
+        }
+    ]
+}
+2025-10-22 21:15:54 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:15:54 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:15:54 [main] INFO  
+🔹 Processing row 449: BG - 403 BRAKE CLEANER     #4038
+2025-10-22 21:16:02 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:16:02 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-403 BRAKE CLEANER     #4038.pdf",
+            "productName": "403 BRAKE CLEANER     #4038",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fc4ebfb6e7e698ecd547"
+        }
+    ]
+}
+2025-10-22 21:16:02 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:16:02 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:16:02 [main] INFO  
+🔹 Processing row 450: BG - 44K
+2025-10-22 21:16:08 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:16:08 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-44K.pdf",
+            "productName": "44K",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fc54bfb6e7e698ecd54c"
+        }
+    ]
+}
+2025-10-22 21:16:08 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:16:08 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:16:08 [main] INFO  
+🔹 Processing row 451: BG - 44K     #208
+2025-10-22 21:16:13 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:16:13 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-44K     #208.pdf",
+            "productName": "44K     #208",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fc59bfb6e7e698ecd551"
+        }
+    ]
+}
+2025-10-22 21:16:13 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:16:13 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:16:13 [main] INFO  
+🔹 Processing row 452: BG - 540 Universal Cooling System Cleaner
+2025-10-22 21:16:22 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:16:22 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-540 Universal Cooling System Cleaner.pdf",
+            "productName": "540 Universal Cooling System Cleaner",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fc62bfb6e7e698ecd556"
+        }
+    ]
+}
+2025-10-22 21:16:22 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:16:22 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:16:22 [main] INFO  
+🔹 Processing row 453: BG - 546 Universal Super cool
+2025-10-22 21:16:28 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:16:28 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-546 Universal Super cool.pdf",
+            "productName": "546 Universal Super cool",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fc68bfb6e7e698ecd55b"
+        }
+    ]
+}
+2025-10-22 21:16:28 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:16:28 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:16:28 [main] INFO  
+🔹 Processing row 454: BG - 75332  75W-140
+2025-10-22 21:16:34 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:16:34 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-75332  75W-140.pdf",
+            "productName": "75332  75W-140",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fc6ebfb6e7e698ecd560"
+        }
+    ]
+}
+2025-10-22 21:16:34 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:16:34 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:16:34 [main] INFO  
+🔹 Processing row 455: BG - 75396   75W-80
+2025-10-22 21:16:39 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:16:39 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-75396   75W-80.pdf",
+            "productName": "75396   75W-80",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fc73bfb6e7e698ecd565"
+        }
+    ]
+}
+2025-10-22 21:16:39 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:16:39 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:16:39 [main] INFO  
+🔹 Processing row 456: BG - 75W - 140       #75232
+2025-10-22 21:16:44 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:16:44 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-75W - 140       #75232.pdf",
+            "productName": "75W - 140       #75232",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fc78bfb6e7e698ecd56a"
+        }
+    ]
+}
+2025-10-22 21:16:44 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:16:44 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:16:44 [main] INFO  
+🔹 Processing row 457: BG - 75W90   75032
+2025-10-22 21:16:49 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:16:49 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-75W90   75032.pdf",
+            "productName": "75W90   75032",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fc7dbfb6e7e698ecd56f"
+        }
+    ]
+}
+2025-10-22 21:16:49 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:16:49 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:16:49 [main] INFO  
+🔹 Processing row 458: BG - 84032  DOT4
+2025-10-22 21:16:55 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:16:55 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-84032  DOT4.pdf",
+            "productName": "84032  DOT4",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fc83bfb6e7e698ecd574"
+        }
+    ]
+}
+2025-10-22 21:16:55 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:16:55 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:16:55 [main] INFO  
+🔹 Processing row 459: BG - Air Intake & Valve Cleaner    260
+2025-10-22 21:17:00 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:17:00 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-Air Intake & Valve Cleaner    260.pdf",
+            "productName": "Air Intake & Valve Cleaner    260",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fc88bfb6e7e698ecd579"
+        }
+    ]
+}
+2025-10-22 21:17:00 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:17:00 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:17:00 [main] INFO  
+🔹 Processing row 460: BG - air intake, valve, & combustion chamber cleaner     281
+2025-10-22 21:17:06 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:17:06 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-Air intake, valve, & combustion chamber cleaner     281.pdf",
+            "productName": "Air intake, valve, & combustion chamber cleaner     281",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fc8ebfb6e7e698ecd57e"
+        }
+    ]
+}
+2025-10-22 21:17:06 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:17:06 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:17:06 [main] INFO  
+🔹 Processing row 461: BG - Ait intake system cleaner   #206
+2025-10-22 21:17:12 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:17:12 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-Ait intake system cleaner   #206.pdf",
+            "productName": "Ait intake system cleaner   #206",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fc94bfb6e7e698ecd583"
+        }
+    ]
+}
+2025-10-22 21:17:12 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:17:12 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:17:12 [main] INFO  
+🔹 Processing row 462: BG - ATC PLUS      #310
+2025-10-22 21:17:17 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:17:17 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-ATC PLUS      #310.pdf",
+            "productName": "ATC PLUS      #310",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fc99bfb6e7e698ecd588"
+        }
+    ]
+}
+2025-10-22 21:17:17 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:17:17 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:17:17 [main] INFO  
+🔹 Processing row 463: BG - Battery Cleaner & Acid Detector    485
+2025-10-22 21:17:22 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:17:22 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-Battery Cleaner & Acid Detector    485.pdf",
+            "productName": "Battery Cleaner & Acid Detector    485",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fc9ebfb6e7e698ecd58d"
+        }
+    ]
+}
+2025-10-22 21:17:22 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:17:22 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:17:22 [main] INFO  
+🔹 Processing row 464: BG - Battery Cleaner Acid detector    485
+2025-10-22 21:17:29 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:17:29 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-Battery Cleaner Acid detector    485.pdf",
+            "productName": "Battery Cleaner Acid detector    485",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fca5bfb6e7e698ecd592"
+        }
+    ]
+}
+2025-10-22 21:17:29 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:17:29 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:17:29 [main] INFO  
+🔹 Processing row 465: BG - Brake Cleaner   403
+2025-10-22 21:17:34 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:17:34 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-Brake Cleaner   403.pdf",
+            "productName": "Brake Cleaner   403",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fcaabfb6e7e698ecd597"
+        }
+    ]
+}
+2025-10-22 21:17:34 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:17:34 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:17:34 [main] INFO  
+🔹 Processing row 466: BG - car intake & combustion chamber cleaner
+2025-10-22 21:17:39 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:17:39 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-Car intake & combustion chamber cleaner.pdf",
+            "productName": "Car intake & combustion chamber cleaner",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fcafbfb6e7e698ecd59c"
+        }
+    ]
+}
+2025-10-22 21:17:39 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:17:39 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:17:39 [main] INFO  
+🔹 Processing row 467: BG - Carb & Choke Cleaner    412
+2025-10-22 21:17:44 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:17:44 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-Carb & Choke Cleaner    412.pdf",
+            "productName": "Carb & Choke Cleaner    412",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fcb4bfb6e7e698ecd5a1"
+        }
+    ]
+}
+2025-10-22 21:17:44 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:17:44 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:17:44 [main] INFO  
+🔹 Processing row 468: BG - CF5     #203
+2025-10-22 21:17:50 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:17:50 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-CF5     #203.pdf",
+            "productName": "CF5     #203",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fcbabfb6e7e698ecd5a6"
+        }
+    ]
+}
+2025-10-22 21:17:50 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:17:50 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:17:50 [main] INFO  
+🔹 Processing row 469: BG - cooling system cleaner      540
+2025-10-22 21:17:56 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:17:56 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-Cooling system cleaner      540.pdf",
+            "productName": "Cooling system cleaner      540",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fcc0bfb6e7e698ecd5ab"
+        }
+    ]
+}
+2025-10-22 21:17:56 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:17:56 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:17:56 [main] INFO  
+🔹 Processing row 470: BG - CVT Fluid   31832
+2025-10-22 21:18:01 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:18:01 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-CVT Fluid   31832.pdf",
+            "productName": "CVT Fluid   31832",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fcc5bfb6e7e698ecd5b0"
+        }
+    ]
+}
+2025-10-22 21:18:01 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:18:01 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:18:01 [main] INFO  
+🔹 Processing row 471: BG - CVT Plus     303
+2025-10-22 21:18:07 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:18:07 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-CVT Plus     303.pdf",
+            "productName": "CVT Plus     303",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fccbbfb6e7e698ecd5b5"
+        }
+    ]
+}
+2025-10-22 21:18:07 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:18:07 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:18:07 [main] INFO  
+🔹 Processing row 472: BG - DFC Plus      248
+2025-10-22 21:18:12 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:18:12 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-DFC Plus      248.pdf",
+            "productName": "DFC Plus      248",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fcd0bfb6e7e698ecd5ba"
+        }
+    ]
+}
+2025-10-22 21:18:12 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:18:12 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:18:12 [main] INFO  
+🔹 Processing row 473: BG - DIESEL CARE    #22932
+2025-10-22 21:18:17 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:18:17 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-DIESEL CARE    #22932.pdf",
+            "productName": "DIESEL CARE    #22932",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fcd5bfb6e7e698ecd5bf"
+        }
+    ]
+}
+2025-10-22 21:18:17 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:18:17 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:18:17 [main] INFO  
+🔹 Processing row 474: BG - DIESEL FUEL SYSTEM CLEANER    #24532
+2025-10-22 21:18:24 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:18:24 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-DIESEL FUEL SYSTEM CLEANER    #24532.pdf",
+            "productName": "DIESEL FUEL SYSTEM CLEANER    #24532",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fcdabfb6e7e698ecd5c4"
+        }
+    ]
+}
+2025-10-22 21:18:24 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:18:24 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:18:24 [main] INFO  
+🔹 Processing row 475: BG - Diesel ISC      (#25532)
+2025-10-22 21:18:31 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:18:31 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-Diesel ISC      (#25532).pdf",
+            "productName": "Diesel ISC      (#25532)",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fce3bfb6e7e698ecd5c9"
+        }
+    ]
+}
+2025-10-22 21:18:31 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:18:31 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:18:31 [main] INFO  
+🔹 Processing row 476: BG - Diesel Oil conditioner
+2025-10-22 21:18:36 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:18:36 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-Diesel Oil conditioner.pdf",
+            "productName": "Diesel Oil conditioner",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fce8bfb6e7e698ecd5ce"
+        }
+    ]
+}
+2025-10-22 21:18:36 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:18:36 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:18:36 [main] INFO  
+🔹 Processing row 477: BG - DIESEL SYSTEM CLEANER 244
+2025-10-22 21:18:42 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:18:42 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-DIESEL SYSTEM CLEANER 244.pdf",
+            "productName": "DIESEL SYSTEM CLEANER 244",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fceebfb6e7e698ecd5d3"
+        }
+    ]
+}
+2025-10-22 21:18:42 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:18:42 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:18:42 [main] INFO  
+🔹 Processing row 478: BG - DOC      #11232
+2025-10-22 21:18:48 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:18:48 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-DOC      #11232.pdf",
+            "productName": "DOC      #11232",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fcf4bfb6e7e698ecd5d8"
+        }
+    ]
+}
+2025-10-22 21:18:48 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:18:48 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:18:48 [main] INFO  
+🔹 Processing row 479: BG - DOT 3    85032
+2025-10-22 21:18:54 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:18:54 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-DOT 3    85032.pdf",
+            "productName": "DOT 3    85032",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fcfabfb6e7e698ecd5dd"
+        }
+    ]
+}
+2025-10-22 21:18:54 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:18:54 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:18:54 [main] INFO  
+🔹 Processing row 480: BG - DOT 4     84032
+2025-10-22 21:18:59 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:18:59 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-DOT 4     84032.pdf",
+            "productName": "DOT 4     84032",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fcffbfb6e7e698ecd5e2"
+        }
+    ]
+}
+2025-10-22 21:18:59 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:18:59 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:18:59 [main] INFO  
+🔹 Processing row 481: BG - Dymanic Engine Cleaner
+2025-10-22 21:19:04 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:19:04 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-Dymanic Engine Cleaner.pdf",
+            "productName": "Dymanic Engine Cleaner",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fd04bfb6e7e698ecd5e7"
+        }
+    ]
+}
+2025-10-22 21:19:04 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:19:04 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:19:04 [main] INFO  
+🔹 Processing row 482: BG - EGR kit
+2025-10-22 21:19:13 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:19:13 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-EGR kit.pdf",
+            "productName": "EGR kit",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fd0dbfb6e7e698ecd5ec"
+        }
+    ]
+}
+2025-10-22 21:19:13 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:19:13 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:19:13 [main] INFO  
+🔹 Processing row 483: BG - EPR      #109
+2025-10-22 21:19:20 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:19:20 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-EPR      #109.pdf",
+            "productName": "EPR      #109",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fd14bfb6e7e698ecd5f1"
+        }
+    ]
+}
+2025-10-22 21:19:20 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:19:20 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:19:20 [main] INFO  
+🔹 Processing row 484: BG - Ethanol Corrision preventer    2126
+2025-10-22 21:19:27 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:19:27 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-Ethanol Corrision preventer    2126.pdf",
+            "productName": "Ethanol Corrision preventer    2126",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fd1abfb6e7e698ecd5f9"
+        }
+    ]
+}
+2025-10-22 21:19:27 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:19:27 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:19:27 [main] INFO  
+🔹 Processing row 485: BG - ethanol fuel system defender
+2025-10-22 21:19:33 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:19:33 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-Ethanol fuel system defender.pdf",
+            "productName": "Ethanol fuel system defender",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fd21bfb6e7e698ecd5fe"
+        }
+    ]
+}
+2025-10-22 21:19:33 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:19:33 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:19:33 [main] INFO  
+🔹 Processing row 486: BG - ETHANOL FUEL SYSTEM DRIER    #287
+2025-10-22 21:19:38 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:19:38 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-ETHANOL FUEL SYSTEM DRIER    #287.pdf",
+            "productName": "ETHANOL FUEL SYSTEM DRIER    #287",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fd26bfb6e7e698ecd606"
+        }
+    ]
+}
+2025-10-22 21:19:38 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:19:38 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:19:38 [main] INFO  
+🔹 Processing row 487: BG - Ethanol System Drier     281
+2025-10-22 21:19:46 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:19:46 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-Ethanol System Drier     281.pdf",
+            "productName": "Ethanol System Drier     281",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fd2ebfb6e7e698ecd60e"
+        }
+    ]
+}
+2025-10-22 21:19:46 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:19:46 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:19:46 [main] INFO  
+🔹 Processing row 488: BG - Frigi Clean        709
+2025-10-22 21:19:52 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:19:52 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-Frigi Clean        709.pdf",
+            "productName": "Frigi Clean        709",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fd34bfb6e7e698ecd613"
+        }
+    ]
+}
+2025-10-22 21:19:52 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:19:52 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:19:52 [main] INFO  
+🔹 Processing row 489: BG - Frigi Fresh       7083
+2025-10-22 21:19:57 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:19:57 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-Frigi Fresh       7083.pdf",
+            "productName": "Frigi Fresh       7083",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fd39bfb6e7e698ecd618"
+        }
+    ]
+}
+2025-10-22 21:19:57 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:19:57 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:19:57 [main] INFO  
+🔹 Processing row 490: BG - Frigi Quiet   701
+2025-10-22 21:20:04 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:20:04 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-Frigi Quiet   701.pdf",
+            "productName": "Frigi Quiet   701",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fd40bfb6e7e698ecd61d"
+        }
+    ]
+}
+2025-10-22 21:20:04 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:20:04 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:20:04 [main] INFO  
+🔹 Processing row 491: BG - FRIGI QUIET  #702
+2025-10-22 21:20:09 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:20:09 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-FRIGI QUIET  #702.pdf",
+            "productName": "FRIGI QUIET  #702",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fd45bfb6e7e698ecd622"
+        }
+    ]
+}
+2025-10-22 21:20:09 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:20:09 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:20:09 [main] INFO  
+🔹 Processing row 492: BG - Frigi-Charge
+2025-10-22 21:20:14 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:20:14 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-Frigi-Charge.pdf",
+            "productName": "Frigi-Charge",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fd4abfb6e7e698ecd62a"
+        }
+    ]
+}
+2025-10-22 21:20:14 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:20:14 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:20:14 [main] INFO  
+🔹 Processing row 493: BG - FRIQI QUIET 7018
+2025-10-22 21:20:19 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:20:19 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-FRIQI QUIET 7018.pdf",
+            "productName": "FRIQI QUIET 7018",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fd4fbfb6e7e698ecd62f"
+        }
+    ]
+}
+2025-10-22 21:20:19 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:20:19 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:20:19 [main] INFO  
+🔹 Processing row 494: BG - fuel injection system cleaner
+2025-10-22 21:20:25 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:20:25 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-Fuel injection system cleaner.pdf",
+            "productName": "Fuel injection system cleaner",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fd55bfb6e7e698ecd634"
+        }
+    ]
+}
+2025-10-22 21:20:25 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:20:25 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:20:25 [main] INFO  
+🔹 Processing row 495: BG - fuel injector & combustion chamber cleaner
+2025-10-22 21:20:30 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:20:30 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-Fuel injector & combustion chamber cleaner.pdf",
+            "productName": "Fuel injector & combustion chamber cleaner",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fd5abfb6e7e698ecd639"
+        }
+    ]
+}
+2025-10-22 21:20:30 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:20:30 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:20:30 [main] INFO  
+🔹 Processing row 496: BG - Fuel system cleaner 44K
+2025-10-22 21:20:35 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:20:35 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-Fuel system cleaner 44K.pdf",
+            "productName": "Fuel system cleaner 44K",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fd5fbfb6e7e698ecd63e"
+        }
+    ]
+}
+2025-10-22 21:20:35 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:20:35 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:20:35 [main] INFO  
+🔹 Processing row 497: BG - fuel system drier
+2025-10-22 21:20:41 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:20:41 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-Fuel system drier.pdf",
+            "productName": "Fuel system drier",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fd65bfb6e7e698ecd643"
+        }
+    ]
+}
+2025-10-22 21:20:41 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:20:41 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:20:41 [main] INFO  
+🔹 Processing row 498: BG - fuel system drier     280
+2025-10-22 21:20:46 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:20:46 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-Fuel system drier     280.pdf",
+            "productName": "Fuel system drier     280",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fd6abfb6e7e698ecd648"
+        }
+    ]
+}
+2025-10-22 21:20:46 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:20:46 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:20:46 [main] INFO  
+🔹 Processing row 499: BG - FUEL SYSTEM DRIER    #280
+2025-10-22 21:20:52 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:20:52 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-FUEL SYSTEM DRIER    #280.pdf",
+            "productName": "FUEL SYSTEM DRIER    #280",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fd70bfb6e7e698ecd64d"
+        }
+    ]
+}
+2025-10-22 21:20:52 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:20:52 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:20:52 [main] INFO  
+🔹 Processing row 500: BG - Fuel System Drier    280
+2025-10-22 21:20:58 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:20:58 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "BG-Fuel System Drier    280.pdf",
+            "productName": "Fuel System Drier    280",
+            "manufacturer": "BG",
+            "status": "success",
+            "sdsId": "68f8fd76bfb6e7e698ecd652"
+        }
+    ]
+}
+2025-10-22 21:20:58 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:20:58 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:20:58 [main] INFO  
+✅ SDS processing complete.

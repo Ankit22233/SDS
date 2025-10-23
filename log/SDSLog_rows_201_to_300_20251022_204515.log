@@ -1,0 +1,1903 @@
+2025-10-22 20:45:15 [main] INFO  🔹 Processing Excel rows 201 to 300
+2025-10-22 20:45:17 [main] INFO  
+🔹 Processing row 201: AC Delco - power steering fluid
+2025-10-22 20:45:28 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:45:28 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Power steering fluid.pdf",
+            "productName": "Power steering fluid",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f524bfb6e7e698ecd075"
+        }
+    ]
+}
+2025-10-22 20:45:28 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:45:28 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:45:28 [main] INFO  
+🔹 Processing row 202: AC Delco - PSF
+2025-10-22 20:45:35 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:45:35 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-PSF.pdf",
+            "productName": "PSF",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f52bbfb6e7e698ecd07a"
+        }
+    ]
+}
+2025-10-22 20:45:35 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:45:35 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:45:35 [main] INFO  
+🔹 Processing row 203: AC Delco - PTFE grease
+2025-10-22 20:45:43 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:45:43 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-PTFE grease.pdf",
+            "productName": "PTFE grease",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f533bfb6e7e698ecd07f"
+        }
+    ]
+}
+2025-10-22 20:45:43 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:45:43 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:45:43 [main] INFO  
+🔹 Processing row 204: AC Delco - PTU sythetic lubricant
+2025-10-22 20:45:53 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:45:53 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-PTU sythetic lubricant.pdf",
+            "productName": "PTU sythetic lubricant",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f53dbfb6e7e698ecd087"
+        }
+    ]
+}
+2025-10-22 20:45:53 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:45:53 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:45:53 [main] INFO  
+🔹 Processing row 205: AC Delco - Quick Detailer
+2025-10-22 20:45:59 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:45:59 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Quick Detailer.pdf",
+            "productName": "Quick Detailer",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f543bfb6e7e698ecd08c"
+        }
+    ]
+}
+2025-10-22 20:45:59 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:45:59 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:45:59 [main] INFO  
+🔹 Processing row 206: AC Delco - rear axle lubricant
+2025-10-22 20:46:08 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:46:08 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Rear axle lubricant.pdf",
+            "productName": "Rear axle lubricant",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f54cbfb6e7e698ecd091"
+        }
+    ]
+}
+2025-10-22 20:46:08 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:46:08 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:46:08 [main] INFO  
+🔹 Processing row 207: AC Delco - rear axle lubricant HE
+2025-10-22 20:46:18 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:46:18 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Rear axle lubricant HE.pdf",
+            "productName": "Rear axle lubricant HE",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f556bfb6e7e698ecd096"
+        }
+    ]
+}
+2025-10-22 20:46:18 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:46:18 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:46:18 [main] INFO  
+🔹 Processing row 208: AC Delco - rear differential clutch fluid
+2025-10-22 20:46:30 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:46:30 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Rear differential clutch fluid.pdf",
+            "productName": "Rear differential clutch fluid",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f562bfb6e7e698ecd09b"
+        }
+    ]
+}
+2025-10-22 20:46:30 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:46:30 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:46:30 [main] INFO  
+🔹 Processing row 209: AC Delco - rear view mirror adhesive
+2025-10-22 20:46:37 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:46:37 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Rear view mirror adhesive.pdf",
+            "productName": "Rear view mirror adhesive",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f569bfb6e7e698ecd0a0"
+        }
+    ]
+}
+2025-10-22 20:46:37 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:46:37 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:46:37 [main] INFO  
+🔹 Processing row 210: AC Delco - rear window adhesive
+2025-10-22 20:46:43 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:46:43 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Rear window adhesive.pdf",
+            "productName": "Rear window adhesive",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f56fbfb6e7e698ecd0a5"
+        }
+    ]
+}
+2025-10-22 20:46:43 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:46:43 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:46:43 [main] INFO  
+🔹 Processing row 211: AC Delco - rearview mirror adhesive
+2025-10-22 20:46:52 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:46:52 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Rearview mirror adhesive.pdf",
+            "productName": "Rearview mirror adhesive",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f578bfb6e7e698ecd0aa"
+        }
+    ]
+}
+2025-10-22 20:46:52 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:46:52 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:46:52 [main] INFO  
+🔹 Processing row 212: AC Delco - rearview mirror adhesiveThreadlocker blue
+2025-10-22 20:46:58 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:46:58 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Rearview mirror adhesiveThreadlocker blue.pdf",
+            "productName": "Rearview mirror adhesiveThreadlocker blue",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f57ebfb6e7e698ecd0af"
+        }
+    ]
+}
+2025-10-22 20:46:58 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:46:58 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:46:58 [main] INFO  
+🔹 Processing row 213: AC Delco - refrigerant 134a
+2025-10-22 20:47:07 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:47:07 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Refrigerant 134a.pdf",
+            "productName": "Refrigerant 134a",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f587bfb6e7e698ecd0b4"
+        }
+    ]
+}
+2025-10-22 20:47:07 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:47:07 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:47:07 [main] INFO  
+🔹 Processing row 214: AC Delco - RTV engine sealant
+2025-10-22 20:47:20 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:47:20 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-RTV engine sealant.pdf",
+            "productName": "RTV engine sealant",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f594bfb6e7e698ecd0b9"
+        }
+    ]
+}
+2025-10-22 20:47:20 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:47:20 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:47:20 [main] INFO  
+🔹 Processing row 215: AC Delco - RTV heavy body silicone
+2025-10-22 20:47:28 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:47:28 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-RTV heavy body silicone.pdf",
+            "productName": "RTV heavy body silicone",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f59cbfb6e7e698ecd0be"
+        }
+    ]
+}
+2025-10-22 20:47:28 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:47:28 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:47:28 [main] INFO  
+🔹 Processing row 216: AC Delco - Rubberized Undercoating (10-1017)
+2025-10-22 20:47:38 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:47:38 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Rubberized Undercoating (10-1017).pdf",
+            "productName": "Rubberized Undercoating (10-1017)",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f5a6bfb6e7e698ecd0c3"
+        }
+    ]
+}
+2025-10-22 20:47:38 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:47:38 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:47:38 [main] INFO  
+🔹 Processing row 217: AC Delco - rust penetrant and inhibitor
+2025-10-22 20:47:46 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:47:46 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Rust penetrant and inhibitor.pdf",
+            "productName": "Rust penetrant and inhibitor",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f5aebfb6e7e698ecd0c8"
+        }
+    ]
+}
+2025-10-22 20:47:46 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:47:46 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:47:46 [main] INFO  
+🔹 Processing row 218: AC DELCO - SILICONE BRAKE LUBRICANT
+2025-10-22 20:47:52 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:47:52 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC DELCO-SILICONE BRAKE LUBRICANT.pdf",
+            "productName": "SILICONE BRAKE LUBRICANT",
+            "manufacturer": "AC DELCO",
+            "status": "success",
+            "sdsId": "68f8f5b4bfb6e7e698ecd0cd"
+        }
+    ]
+}
+2025-10-22 20:47:52 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:47:52 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:47:52 [main] INFO  
+🔹 Processing row 219: AC Delco - super charger oil
+2025-10-22 20:47:57 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:47:57 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Super charger oil.pdf",
+            "productName": "Super charger oil",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f5b9bfb6e7e698ecd0d2"
+        }
+    ]
+}
+2025-10-22 20:47:57 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:47:57 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:47:57 [main] INFO  
+🔹 Processing row 220: AC Delco - super lube
+2025-10-22 20:48:05 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:48:05 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Super lube.pdf",
+            "productName": "Super lube",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f5c1bfb6e7e698ecd0d7"
+        }
+    ]
+}
+2025-10-22 20:48:05 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:48:05 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:48:05 [main] INFO  
+🔹 Processing row 221: AC Delco - Synchromesh transmission fluid
+2025-10-22 20:48:16 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:48:16 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Synchromesh transmission fluid.pdf",
+            "productName": "Synchromesh transmission fluid",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f5ccbfb6e7e698ecd0dc"
+        }
+    ]
+}
+2025-10-22 20:48:16 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:48:16 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:48:16 [main] INFO  
+🔹 Processing row 222: AC Delco - synthetic grease
+2025-10-22 20:48:28 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:48:28 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Synthetic grease.pdf",
+            "productName": "Synthetic grease",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f5d8bfb6e7e698ecd0e1"
+        }
+    ]
+}
+2025-10-22 20:48:28 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:48:28 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:48:28 [main] INFO  
+🔹 Processing row 223: AC Delco - synthetic LV ATF
+2025-10-22 20:48:37 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:48:37 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Synthetic LV ATF.pdf",
+            "productName": "Synthetic LV ATF",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f5e1bfb6e7e698ecd0e6"
+        }
+    ]
+}
+2025-10-22 20:48:37 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:48:37 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:48:37 [main] INFO  
+🔹 Processing row 224: AC Delco - thread sealant
+2025-10-22 20:48:46 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:48:46 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Thread sealant.pdf",
+            "productName": "Thread sealant",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f5eabfb6e7e698ecd0eb"
+        }
+    ]
+}
+2025-10-22 20:48:46 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:48:46 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:48:46 [main] INFO  
+🔹 Processing row 225: AC Delco - Threadlocker (red)
+2025-10-22 20:48:53 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:48:53 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Threadlocker (red).pdf",
+            "productName": "Threadlocker (red)",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f5f1bfb6e7e698ecd0f0"
+        }
+    ]
+}
+2025-10-22 20:48:53 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:48:53 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:48:53 [main] INFO  
+🔹 Processing row 226: AC Delco - threadlocker blue
+2025-10-22 20:49:00 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:49:00 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Threadlocker blue.pdf",
+            "productName": "Threadlocker blue",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f5f8bfb6e7e698ecd0f8"
+        }
+    ]
+}
+2025-10-22 20:49:00 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:49:00 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:49:00 [main] INFO  
+🔹 Processing row 227: AC Delco - T-IV ATF
+2025-10-22 20:49:10 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:49:10 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-T-IV ATF.pdf",
+            "productName": "T-IV ATF",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f602bfb6e7e698ecd0fd"
+        }
+    ]
+}
+2025-10-22 20:49:10 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:49:10 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:49:10 [main] INFO  
+🔹 Processing row 228: AC Delco - top engine cleaner
+2025-10-22 20:49:18 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:49:18 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Top engine cleaner.pdf",
+            "productName": "Top engine cleaner",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f60abfb6e7e698ecd102"
+        }
+    ]
+}
+2025-10-22 20:49:18 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:49:18 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:49:18 [main] INFO  
+🔹 Processing row 229: AC Delco - top engine grease
+2025-10-22 20:49:27 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:49:27 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Top engine grease.pdf",
+            "productName": "Top engine grease",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f613bfb6e7e698ecd107"
+        }
+    ]
+}
+2025-10-22 20:49:27 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:49:27 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:49:27 [main] INFO  
+🔹 Processing row 230: AC Delco - touch screen cleaner
+2025-10-22 20:49:36 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:49:36 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Touch screen cleaner.pdf",
+            "productName": "Touch screen cleaner",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f61bbfb6e7e698ecd10c"
+        }
+    ]
+}
+2025-10-22 20:49:36 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:49:36 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:49:36 [main] INFO  
+🔹 Processing row 231: AC Delco - touch up lacquer
+2025-10-22 20:49:48 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:49:48 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Touch up lacquer.pdf",
+            "productName": "Touch up lacquer",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f628bfb6e7e698ecd111"
+        }
+    ]
+}
+2025-10-22 20:49:48 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:49:48 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:49:48 [main] INFO  
+🔹 Processing row 232: AC Delco - transfer case fluid
+2025-10-22 20:49:56 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:49:56 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Transfer case fluid.pdf",
+            "productName": "Transfer case fluid",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f630bfb6e7e698ecd119"
+        }
+    ]
+}
+2025-10-22 20:49:56 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:49:56 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:49:56 [main] INFO  
+🔹 Processing row 233: AC Delco - Upholstery carpet stain remover
+2025-10-22 20:50:03 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:50:03 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Upholstery carpet stain remover.pdf",
+            "productName": "Upholstery carpet stain remover",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f637bfb6e7e698ecd11e"
+        }
+    ]
+}
+2025-10-22 20:50:03 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:50:03 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:50:03 [main] INFO  
+🔹 Processing row 234: AC DELCO - UPPER ENGINE & FUEL INJECTOR CLEANER
+2025-10-22 20:50:11 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:50:11 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC DELCO-UPPER ENGINE & FUEL INJECTOR CLEANER.pdf",
+            "productName": "UPPER ENGINE & FUEL INJECTOR CLEANER",
+            "manufacturer": "AC DELCO",
+            "status": "success",
+            "sdsId": "68f8f63fbfb6e7e698ecd123"
+        }
+    ]
+}
+2025-10-22 20:50:11 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:50:11 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:50:11 [main] INFO  
+🔹 Processing row 235: AC Delco - upper engine fuel injection cleaner
+2025-10-22 20:50:20 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:50:20 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Upper engine fuel injection cleaner.pdf",
+            "productName": "Upper engine fuel injection cleaner",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f648bfb6e7e698ecd128"
+        }
+    ]
+}
+2025-10-22 20:50:20 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:50:20 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:50:20 [main] INFO  
+🔹 Processing row 236: AC Delco - Upper Enginie & Fuel Injector cleaner
+2025-10-22 20:50:28 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:50:28 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Upper Enginie & Fuel Injector cleaner.pdf",
+            "productName": "Upper Enginie & Fuel Injector cleaner",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f650bfb6e7e698ecd12d"
+        }
+    ]
+}
+2025-10-22 20:50:28 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:50:28 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:50:28 [main] INFO  
+🔹 Processing row 237: AC Delco - Versatrak Fluid
+2025-10-22 20:50:36 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:50:36 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Versatrak Fluid.pdf",
+            "productName": "Versatrak Fluid",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f658bfb6e7e698ecd132"
+        }
+    ]
+}
+2025-10-22 20:50:36 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:50:36 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:50:36 [main] INFO  
+🔹 Processing row 238: AC Delco - Vinyl rubber & tire dressing
+2025-10-22 20:50:42 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:50:42 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Vinyl rubber & tire dressing.pdf",
+            "productName": "Vinyl rubber & tire dressing",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f65ebfb6e7e698ecd137"
+        }
+    ]
+}
+2025-10-22 20:50:42 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:50:42 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:50:42 [main] INFO  
+🔹 Processing row 239: AC Delco - Wheel & Rim Cleaner
+2025-10-22 20:50:48 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:50:48 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Wheel & Rim Cleaner.pdf",
+            "productName": "Wheel & Rim Cleaner",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f664bfb6e7e698ecd13c"
+        }
+    ]
+}
+2025-10-22 20:50:48 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:50:48 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:50:48 [main] INFO  
+🔹 Processing row 240: AC Delco - wheel bearing & chassis grease
+2025-10-22 20:50:56 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:50:56 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-Wheel bearing & chassis grease.pdf",
+            "productName": "Wheel bearing & chassis grease",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f66bbfb6e7e698ecd141"
+        }
+    ]
+}
+2025-10-22 20:50:56 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:50:56 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:50:56 [main] INFO  
+🔹 Processing row 241: AC Delco - WS-ATF
+2025-10-22 20:51:05 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:51:05 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Delco-WS-ATF.pdf",
+            "productName": "WS-ATF",
+            "manufacturer": "AC Delco",
+            "status": "success",
+            "sdsId": "68f8f675bfb6e7e698ecd146"
+        }
+    ]
+}
+2025-10-22 20:51:05 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:51:05 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:51:05 [main] INFO  
+🔹 Processing row 242: Ac Pro - flush and clean
+2025-10-22 20:51:13 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:51:13 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Ac Pro-Flush and clean.pdf",
+            "productName": "Flush and clean",
+            "manufacturer": "Ac Pro",
+            "status": "success",
+            "sdsId": "68f8f67dbfb6e7e698ecd14b"
+        }
+    ]
+}
+2025-10-22 20:51:13 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:51:13 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:51:13 [main] INFO  
+🔹 Processing row 243: AC Pro - leak detector dye
+2025-10-22 20:51:19 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:51:19 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Pro-Leak detector dye.pdf",
+            "productName": "Leak detector dye",
+            "manufacturer": "AC Pro",
+            "status": "success",
+            "sdsId": "68f8f683bfb6e7e698ecd150"
+        }
+    ]
+}
+2025-10-22 20:51:19 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:51:19 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:51:19 [main] INFO  
+🔹 Processing row 244: AC Pro - Pag 100
+2025-10-22 20:51:28 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:51:28 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Pro-Pag 100.pdf",
+            "productName": "Pag 100",
+            "manufacturer": "AC Pro",
+            "status": "success",
+            "sdsId": "68f8f68cbfb6e7e698ecd155"
+        }
+    ]
+}
+2025-10-22 20:51:28 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:51:28 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:51:28 [main] INFO  
+🔹 Processing row 245: AC Pro - UV dye
+2025-10-22 20:51:37 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:51:37 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AC Pro-UV dye.pdf",
+            "productName": "UV dye",
+            "manufacturer": "AC Pro",
+            "status": "success",
+            "sdsId": "68f8f695bfb6e7e698ecd15a"
+        }
+    ]
+}
+2025-10-22 20:51:37 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:51:37 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:51:37 [main] INFO  
+🔹 Processing row 246: Ace - foam n clean
+2025-10-22 20:51:45 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:51:45 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Ace-Foam n clean.pdf",
+            "productName": "Foam n clean",
+            "manufacturer": "Ace",
+            "status": "success",
+            "sdsId": "68f8f69dbfb6e7e698ecd15f"
+        }
+    ]
+}
+2025-10-22 20:51:45 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:51:45 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:51:45 [main] INFO  
+🔹 Processing row 247: Ace - Rust Stop
+2025-10-22 20:51:54 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:51:54 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Ace-Rust Stop.pdf",
+            "productName": "Rust Stop",
+            "manufacturer": "Ace",
+            "status": "success",
+            "sdsId": "68f8f6a6bfb6e7e698ecd164"
+        }
+    ]
+}
+2025-10-22 20:51:54 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:51:54 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:51:54 [main] INFO  
+🔹 Processing row 248: Ace - striping paint
+2025-10-22 20:52:04 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:52:04 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Ace-Striping paint.pdf",
+            "productName": "Striping paint",
+            "manufacturer": "Ace",
+            "status": "success",
+            "sdsId": "68f8f6b0bfb6e7e698ecd169"
+        }
+    ]
+}
+2025-10-22 20:52:04 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:52:04 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:52:04 [main] INFO  
+🔹 Processing row 249: Acetylene - Acetylene
+2025-10-22 20:52:12 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:52:12 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Acetylene-Acetylene.pdf",
+            "productName": "Acetylene",
+            "manufacturer": "Acetylene",
+            "status": "success",
+            "sdsId": "68f8f6b8bfb6e7e698ecd16e"
+        }
+    ]
+}
+2025-10-22 20:52:12 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:52:12 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:52:12 [main] INFO  
+🔹 Processing row 250: Acme - Acetone
+2025-10-22 20:52:22 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:52:22 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Acme-Acetone.pdf",
+            "productName": "Acetone",
+            "manufacturer": "Acme",
+            "status": "success",
+            "sdsId": "68f8f6c2bfb6e7e698ecd173"
+        }
+    ]
+}
+2025-10-22 20:52:22 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:52:22 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:52:22 [main] INFO  
+🔹 Processing row 251: ACME - finish one
+2025-10-22 20:52:30 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:52:30 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "ACME-Finish one.pdf",
+            "productName": "Finish one",
+            "manufacturer": "ACME",
+            "status": "success",
+            "sdsId": "68f8f6cabfb6e7e698ecd178"
+        }
+    ]
+}
+2025-10-22 20:52:30 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:52:30 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:52:30 [main] INFO  
+🔹 Processing row 252: Acura - all wheel drive fluid
+2025-10-22 20:52:36 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:52:36 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Acura-All wheel drive fluid.pdf",
+            "productName": "All wheel drive fluid",
+            "manufacturer": "Acura",
+            "status": "success",
+            "sdsId": "68f8f6d0bfb6e7e698ecd17d"
+        }
+    ]
+}
+2025-10-22 20:52:36 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:52:36 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:52:36 [main] INFO  
+🔹 Processing row 253: Acura - Antifreeze type Z
+2025-10-22 20:52:44 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:52:44 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Acura-Antifreeze type Z.pdf",
+            "productName": "Antifreeze type Z",
+            "manufacturer": "Acura",
+            "status": "success",
+            "sdsId": "68f8f6d8bfb6e7e698ecd182"
+        }
+    ]
+}
+2025-10-22 20:52:44 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:52:44 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:52:44 [main] INFO  
+🔹 Processing row 254: Acura - ATF 2.0
+2025-10-22 20:52:52 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:52:52 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Acura-ATF 2.0.pdf",
+            "productName": "ATF 2.0",
+            "manufacturer": "Acura",
+            "status": "success",
+            "sdsId": "68f8f6e0bfb6e7e698ecd187"
+        }
+    ]
+}
+2025-10-22 20:52:52 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:52:52 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:52:52 [main] INFO  
+🔹 Processing row 255: Acura - ATF 3.1
+2025-10-22 20:53:02 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:53:02 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Acura-ATF 3.1.pdf",
+            "productName": "ATF 3.1",
+            "manufacturer": "Acura",
+            "status": "success",
+            "sdsId": "68f8f6eabfb6e7e698ecd18c"
+        }
+    ]
+}
+2025-10-22 20:53:02 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:53:02 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:53:02 [main] INFO  
+🔹 Processing row 256: Acura - ATF DW-1
+2025-10-22 20:53:12 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:53:12 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Acura-ATF DW-1.pdf",
+            "productName": "ATF DW-1",
+            "manufacturer": "Acura",
+            "status": "success",
+            "sdsId": "68f8f6f4bfb6e7e698ecd191"
+        }
+    ]
+}
+2025-10-22 20:53:12 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:53:12 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:53:12 [main] INFO  
+🔹 Processing row 257: Acura - AWD Fluid
+2025-10-22 20:53:18 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:53:18 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Acura-AWD Fluid.pdf",
+            "productName": "AWD Fluid",
+            "manufacturer": "Acura",
+            "status": "success",
+            "sdsId": "68f8f6fabfb6e7e698ecd196"
+        }
+    ]
+}
+2025-10-22 20:53:18 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:53:18 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:53:18 [main] INFO  
+🔹 Processing row 258: Acura - carpet cleaner
+2025-10-22 20:53:26 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:53:26 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Acura-Carpet cleaner.pdf",
+            "productName": "Carpet cleaner",
+            "manufacturer": "Acura",
+            "status": "success",
+            "sdsId": "68f8f701bfb6e7e698ecd19b"
+        }
+    ]
+}
+2025-10-22 20:53:26 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:53:26 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:53:26 [main] INFO  
+🔹 Processing row 259: Acura - leather & vinyl protectant
+2025-10-22 20:53:32 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:53:32 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Acura-Leather & vinyl protectant.pdf",
+            "productName": "Leather & vinyl protectant",
+            "manufacturer": "Acura",
+            "status": "success",
+            "sdsId": "68f8f708bfb6e7e698ecd1a0"
+        }
+    ]
+}
+2025-10-22 20:53:32 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:53:32 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:53:32 [main] INFO  
+🔹 Processing row 260: Acura - silicone spray
+2025-10-22 20:53:40 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:53:40 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Acura-Silicone spray.pdf",
+            "productName": "Silicone spray",
+            "manufacturer": "Acura",
+            "status": "success",
+            "sdsId": "68f8f710bfb6e7e698ecd1a5"
+        }
+    ]
+}
+2025-10-22 20:53:40 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:53:40 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:53:40 [main] INFO  
+🔹 Processing row 261: Acura - spray cleaner & polish
+2025-10-22 20:53:49 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:53:49 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Acura-Spray cleaner & polish.pdf",
+            "productName": "Spray cleaner & polish",
+            "manufacturer": "Acura",
+            "status": "success",
+            "sdsId": "68f8f719bfb6e7e698ecd1aa"
+        }
+    ]
+}
+2025-10-22 20:53:49 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:53:49 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:53:49 [main] INFO  
+🔹 Processing row 262: Acura - VTM-4
+2025-10-22 20:53:55 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:53:55 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Acura-VTM-4.pdf",
+            "productName": "VTM-4",
+            "manufacturer": "Acura",
+            "status": "success",
+            "sdsId": "68f8f71fbfb6e7e698ecd1af"
+        }
+    ]
+}
+2025-10-22 20:53:55 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:53:55 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:53:55 [main] INFO  
+🔹 Processing row 263: Adam's Polishes - buttery wax
+2025-10-22 20:54:04 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:54:04 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Adam's Polishes-Buttery wax.pdf",
+            "productName": "Buttery wax",
+            "manufacturer": "Adam's Polishes",
+            "status": "success",
+            "sdsId": "68f8f728bfb6e7e698ecd1b4"
+        }
+    ]
+}
+2025-10-22 20:54:04 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:54:04 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:54:04 [main] INFO  
+🔹 Processing row 264: Adam's Polishes - car shampoo
+2025-10-22 20:54:12 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:54:12 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Adam's Polishes-Car shampoo.pdf",
+            "productName": "Car shampoo",
+            "manufacturer": "Adam's Polishes",
+            "status": "success",
+            "sdsId": "68f8f730bfb6e7e698ecd1b9"
+        }
+    ]
+}
+2025-10-22 20:54:12 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:54:12 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:54:12 [main] INFO  
+🔹 Processing row 265: Adam's Polishes - detail spray
+2025-10-22 20:54:20 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:54:20 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Adam's Polishes-Detail spray.pdf",
+            "productName": "Detail spray",
+            "manufacturer": "Adam's Polishes",
+            "status": "success",
+            "sdsId": "68f8f738bfb6e7e698ecd1be"
+        }
+    ]
+}
+2025-10-22 20:54:20 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:54:20 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:54:20 [main] INFO  
+🔹 Processing row 266: Adam's Polishes - tire & rubber cleaner
+2025-10-22 20:54:26 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:54:26 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Adam's Polishes-Tire & rubber cleaner.pdf",
+            "productName": "Tire & rubber cleaner",
+            "manufacturer": "Adam's Polishes",
+            "status": "success",
+            "sdsId": "68f8f73dbfb6e7e698ecd1c3"
+        }
+    ]
+}
+2025-10-22 20:54:26 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:54:26 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:54:26 [main] INFO  
+🔹 Processing row 267: Adam's Polishes - waterless wash
+2025-10-22 20:54:31 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:54:31 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Adam's Polishes-Waterless wash.pdf",
+            "productName": "Waterless wash",
+            "manufacturer": "Adam's Polishes",
+            "status": "success",
+            "sdsId": "68f8f743bfb6e7e698ecd1c8"
+        }
+    ]
+}
+2025-10-22 20:54:31 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:54:31 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:54:31 [main] INFO  
+🔹 Processing row 268: Adams Polishes - carpet & upholstery cleaner
+2025-10-22 20:54:36 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:54:36 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Adams Polishes-Carpet & upholstery cleaner.pdf",
+            "productName": "Carpet & upholstery cleaner",
+            "manufacturer": "Adams Polishes",
+            "status": "success",
+            "sdsId": "68f8f748bfb6e7e698ecd1cd"
+        }
+    ]
+}
+2025-10-22 20:54:36 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:54:36 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:54:36 [main] INFO  
+🔹 Processing row 269: Adams Polishes - interior detailer
+2025-10-22 20:54:41 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:54:41 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Adams Polishes-Interior detailer.pdf",
+            "productName": "Interior detailer",
+            "manufacturer": "Adams Polishes",
+            "status": "success",
+            "sdsId": "68f8f74dbfb6e7e698ecd1d2"
+        }
+    ]
+}
+2025-10-22 20:54:41 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:54:41 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:54:41 [main] INFO  
+🔹 Processing row 270: Adams Polishes - leather conditioner
+2025-10-22 20:54:50 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:54:50 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Adams Polishes-Leather conditioner.pdf",
+            "productName": "Leather conditioner",
+            "manufacturer": "Adams Polishes",
+            "status": "success",
+            "sdsId": "68f8f756bfb6e7e698ecd1d7"
+        }
+    ]
+}
+2025-10-22 20:54:50 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:54:50 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:54:50 [main] INFO  
+🔹 Processing row 271: Adams Polishes - rubber mat & liner cleaner
+2025-10-22 20:54:58 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:54:58 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Adams Polishes-Rubber mat & liner cleaner.pdf",
+            "productName": "Rubber mat & liner cleaner",
+            "manufacturer": "Adams Polishes",
+            "status": "success",
+            "sdsId": "68f8f75ebfb6e7e698ecd1dc"
+        }
+    ]
+}
+2025-10-22 20:54:58 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:54:58 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:54:58 [main] INFO  
+🔹 Processing row 272: Adams Polishes - tire shine
+2025-10-22 20:55:07 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:55:07 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Adams Polishes-Tire shine.pdf",
+            "productName": "Tire shine",
+            "manufacturer": "Adams Polishes",
+            "status": "success",
+            "sdsId": "68f8f767bfb6e7e698ecd1e1"
+        }
+    ]
+}
+2025-10-22 20:55:07 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:55:07 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:55:07 [main] INFO  
+🔹 Processing row 273: Adams Polishes - wheel cleaner
+2025-10-22 20:55:15 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:55:15 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Adams Polishes-Wheel cleaner.pdf",
+            "productName": "Wheel cleaner",
+            "manufacturer": "Adams Polishes",
+            "status": "success",
+            "sdsId": "68f8f76fbfb6e7e698ecd1e6"
+        }
+    ]
+}
+2025-10-22 20:55:15 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:55:15 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:55:15 [main] INFO  
+🔹 Processing row 274: Aero - carpet shampoo
+2025-10-22 20:55:23 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:55:23 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Aero-Carpet shampoo.pdf",
+            "productName": "Carpet shampoo",
+            "manufacturer": "Aero",
+            "status": "success",
+            "sdsId": "68f8f777bfb6e7e698ecd1eb"
+        }
+    ]
+}
+2025-10-22 20:55:23 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:55:23 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:55:23 [main] INFO  
+🔹 Processing row 275: Aero Kroil - loosen frozen metal
+2025-10-22 20:55:29 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:55:29 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Aero Kroil-Loosen frozen metal.pdf",
+            "productName": "Loosen frozen metal",
+            "manufacturer": "Aero Kroil",
+            "status": "success",
+            "sdsId": "68f8f77dbfb6e7e698ecd1f0"
+        }
+    ]
+}
+2025-10-22 20:55:29 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:55:29 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:55:29 [main] INFO  
+🔹 Processing row 276: Aerofresh - Aerofresh 7
+2025-10-22 20:55:35 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:55:35 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Aerofresh-Aerofresh 7.pdf",
+            "productName": "Aerofresh 7",
+            "manufacturer": "Aerofresh",
+            "status": "success",
+            "sdsId": "68f8f783bfb6e7e698ecd1f5"
+        }
+    ]
+}
+2025-10-22 20:55:35 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:55:35 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:55:35 [main] INFO  
+🔹 Processing row 277: Agri Star - herbicide
+2025-10-22 20:55:41 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:55:41 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Agri Star-Herbicide.pdf",
+            "productName": "Herbicide",
+            "manufacturer": "Agri Star",
+            "status": "success",
+            "sdsId": "68f8f789bfb6e7e698ecd1fa"
+        }
+    ]
+}
+2025-10-22 20:55:41 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:55:41 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:55:41 [main] INFO  
+🔹 Processing row 278: AGS - Lith-ease
+2025-10-22 20:55:48 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:55:48 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AGS-Lith-ease.pdf",
+            "productName": "Lith-ease",
+            "manufacturer": "AGS",
+            "status": "success",
+            "sdsId": "68f8f790bfb6e7e698ecd1ff"
+        }
+    ]
+}
+2025-10-22 20:55:48 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:55:48 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:55:48 [main] INFO  
+🔹 Processing row 279: AIM - Magic Clean
+2025-10-22 20:55:57 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:55:57 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AIM-Magic Clean.pdf",
+            "productName": "Magic Clean",
+            "manufacturer": "AIM",
+            "status": "success",
+            "sdsId": "68f8f799bfb6e7e698ecd204"
+        }
+    ]
+}
+2025-10-22 20:55:57 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:55:57 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:55:57 [main] INFO  
+🔹 Processing row 280: AIM - Super Spotter
+2025-10-22 20:56:06 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:56:06 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AIM-Super Spotter.pdf",
+            "productName": "Super Spotter",
+            "manufacturer": "AIM",
+            "status": "success",
+            "sdsId": "68f8f7a2bfb6e7e698ecd209"
+        }
+    ]
+}
+2025-10-22 20:56:06 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:56:06 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:56:06 [main] INFO  
+🔹 Processing row 281: Air Tool Oil - Air Tool Oil
+2025-10-22 20:56:14 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:56:14 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Air Tool Oil-Air Tool Oil.pdf",
+            "productName": "Air Tool Oil",
+            "manufacturer": "Air Tool Oil",
+            "status": "success",
+            "sdsId": "68f8f7aabfb6e7e698ecd20e"
+        }
+    ]
+}
+2025-10-22 20:56:14 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:56:14 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:56:14 [main] INFO  
+🔹 Processing row 282: Aircraft - paint remover
+2025-10-22 20:56:27 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:56:27 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Aircraft-Paint remover.pdf",
+            "productName": "Paint remover",
+            "manufacturer": "Aircraft",
+            "status": "success",
+            "sdsId": "68f8f7b6bfb6e7e698ecd213"
+        }
+    ]
+}
+2025-10-22 20:56:27 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:56:27 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:56:27 [main] INFO  
+🔹 Processing row 283: AJAX - AJAX
+2025-10-22 20:56:34 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:56:34 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AJAX-AJAX.pdf",
+            "productName": "AJAX",
+            "manufacturer": "AJAX",
+            "status": "success",
+            "sdsId": "68f8f7bebfb6e7e698ecd218"
+        }
+    ]
+}
+2025-10-22 20:56:34 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:56:34 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:56:34 [main] INFO  
+🔹 Processing row 284: AJAX - cleaner
+2025-10-22 20:56:42 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:56:42 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AJAX-Cleaner.pdf",
+            "productName": "Cleaner",
+            "manufacturer": "AJAX",
+            "status": "success",
+            "sdsId": "68f8f7c6bfb6e7e698ecd21d"
+        }
+    ]
+}
+2025-10-22 20:56:42 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:56:42 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:56:42 [main] INFO  
+🔹 Processing row 285: AKZO Nobel - sikkens reducer
+2025-10-22 20:56:47 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:56:47 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AKZO Nobel-Sikkens reducer.pdf",
+            "productName": "Sikkens reducer",
+            "manufacturer": "AKZO Nobel",
+            "status": "success",
+            "sdsId": "68f8f7cbbfb6e7e698ecd222"
+        }
+    ]
+}
+2025-10-22 20:56:47 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:56:47 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:56:47 [main] INFO  
+🔹 Processing row 286: AKzoNobel (Sikkens) - Autobase plus
+2025-10-22 20:56:57 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:56:57 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AKzoNobel (Sikkens)-Autobase plus.pdf",
+            "productName": "Autobase plus",
+            "manufacturer": "AKzoNobel (Sikkens)",
+            "status": "success",
+            "sdsId": "68f8f7d5bfb6e7e698ecd227"
+        }
+    ]
+}
+2025-10-22 20:56:57 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:56:57 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:56:57 [main] INFO  
+🔹 Processing row 287: AKzoNobel (Sikkens) - basecoat blending additive
+2025-10-22 20:57:02 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:57:02 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AKzoNobel (Sikkens)-Basecoat blending additive.pdf",
+            "productName": "Basecoat blending additive",
+            "manufacturer": "AKzoNobel (Sikkens)",
+            "status": "success",
+            "sdsId": "68f8f7dabfb6e7e698ecd22c"
+        }
+    ]
+}
+2025-10-22 20:57:02 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:57:02 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:57:02 [main] INFO  
+🔹 Processing row 288: AKzoNobel (Sikkens) - Colorbuild Plus
+2025-10-22 20:57:11 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:57:11 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AKzoNobel (Sikkens)-Colorbuild Plus.pdf",
+            "productName": "Colorbuild Plus",
+            "manufacturer": "AKzoNobel (Sikkens)",
+            "status": "success",
+            "sdsId": "68f8f7e3bfb6e7e698ecd231"
+        }
+    ]
+}
+2025-10-22 20:57:11 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:57:11 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:57:11 [main] INFO  
+🔹 Processing row 289: AKzoNobel (Sikkens) - mediun reducer
+2025-10-22 20:57:16 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:57:16 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AKzoNobel (Sikkens)-Mediun reducer.pdf",
+            "productName": "Mediun reducer",
+            "manufacturer": "AKzoNobel (Sikkens)",
+            "status": "success",
+            "sdsId": "68f8f7e8bfb6e7e698ecd236"
+        }
+    ]
+}
+2025-10-22 20:57:16 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:57:16 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:57:16 [main] INFO  
+🔹 Processing row 290: AKzoNobel (Sikkens) - rapid activator
+2025-10-22 20:57:21 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:57:21 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AKzoNobel (Sikkens)-Rapid activator.pdf",
+            "productName": "Rapid activator",
+            "manufacturer": "AKzoNobel (Sikkens)",
+            "status": "success",
+            "sdsId": "68f8f7edbfb6e7e698ecd23b"
+        }
+    ]
+}
+2025-10-22 20:57:21 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:57:21 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:57:21 [main] INFO  
+🔹 Processing row 291: AKzoNobel (Sikkens) - RM midcoat hardener
+2025-10-22 20:57:26 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:57:26 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AKzoNobel (Sikkens)-RM midcoat hardener.pdf",
+            "productName": "RM midcoat hardener",
+            "manufacturer": "AKzoNobel (Sikkens)",
+            "status": "success",
+            "sdsId": "68f8f7f2bfb6e7e698ecd240"
+        }
+    ]
+}
+2025-10-22 20:57:26 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:57:26 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:57:26 [main] INFO  
+🔹 Processing row 292: AKzoNobel (Sikkens) - sealer hardener slow
+2025-10-22 20:57:32 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:57:32 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AKzoNobel (Sikkens)-Sealer hardener slow.pdf",
+            "productName": "Sealer hardener slow",
+            "manufacturer": "AKzoNobel (Sikkens)",
+            "status": "success",
+            "sdsId": "68f8f7f7bfb6e7e698ecd245"
+        }
+    ]
+}
+2025-10-22 20:57:32 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:57:32 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:57:32 [main] INFO  
+🔹 Processing row 293: AKzoNobel (Sikkens) - standard activator
+2025-10-22 20:57:37 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:57:37 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AKzoNobel (Sikkens)-Standard activator.pdf",
+            "productName": "Standard activator",
+            "manufacturer": "AKzoNobel (Sikkens)",
+            "status": "success",
+            "sdsId": "68f8f7fdbfb6e7e698ecd24a"
+        }
+    ]
+}
+2025-10-22 20:57:37 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:57:37 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:57:37 [main] INFO  
+🔹 Processing row 294: Akzonobel Sikkens - Activator WB
+2025-10-22 20:57:42 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:57:42 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Akzonobel Sikkens-Activator WB.pdf",
+            "productName": "Activator WB",
+            "manufacturer": "Akzonobel Sikkens",
+            "status": "success",
+            "sdsId": "68f8f802bfb6e7e698ecd24f"
+        }
+    ]
+}
+2025-10-22 20:57:42 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:57:42 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:57:42 [main] INFO  
+🔹 Processing row 295: Akzonobel Sikkens - Autoclear HS+ 2 pack fast
+2025-10-22 20:57:48 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:57:48 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Akzonobel Sikkens-Autoclear HS+ 2 pack fast.pdf",
+            "productName": "Autoclear HS+ 2 pack fast",
+            "manufacturer": "Akzonobel Sikkens",
+            "status": "success",
+            "sdsId": "68f8f808bfb6e7e698ecd254"
+        }
+    ]
+}
+2025-10-22 20:57:48 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:57:48 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:57:48 [main] INFO  
+🔹 Processing row 296: Akzonobel Sikkens - autoclear pc hardener
+2025-10-22 20:57:53 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:57:53 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Akzonobel Sikkens-Autoclear pc hardener.pdf",
+            "productName": "Autoclear pc hardener",
+            "manufacturer": "Akzonobel Sikkens",
+            "status": "success",
+            "sdsId": "68f8f80dbfb6e7e698ecd259"
+        }
+    ]
+}
+2025-10-22 20:57:53 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:57:53 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:57:53 [main] INFO  
+🔹 Processing row 297: Akzonobel Sikkens - autoclear PC production
+2025-10-22 20:57:59 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:57:59 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Akzonobel Sikkens-Autoclear PC production.pdf",
+            "productName": "Autoclear PC production",
+            "manufacturer": "Akzonobel Sikkens",
+            "status": "success",
+            "sdsId": "68f8f812bfb6e7e698ecd25e"
+        }
+    ]
+}
+2025-10-22 20:57:59 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:57:59 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:57:59 [main] INFO  
+🔹 Processing row 298: Akzonobel Sikkens - autoprep pretreatment wipes
+2025-10-22 20:58:03 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:58:03 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Akzonobel Sikkens-Autoprep pretreatment wipes.pdf",
+            "productName": "Autoprep pretreatment wipes",
+            "manufacturer": "Akzonobel Sikkens",
+            "status": "success",
+            "sdsId": "68f8f817bfb6e7e698ecd263"
+        }
+    ]
+}
+2025-10-22 20:58:03 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:58:03 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:58:03 [main] INFO  
+🔹 Processing row 299: Akzonobel Sikkens - Autosurfacer
+2025-10-22 20:58:08 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:58:08 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Akzonobel Sikkens-Autosurfacer.pdf",
+            "productName": "Autosurfacer",
+            "manufacturer": "Akzonobel Sikkens",
+            "status": "success",
+            "sdsId": "68f8f81cbfb6e7e698ecd268"
+        }
+    ]
+}
+2025-10-22 20:58:08 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:58:08 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:58:08 [main] INFO  
+🔹 Processing row 300: Akzonobel Sikkens - Basecoat
+2025-10-22 20:58:13 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:58:13 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Akzonobel Sikkens-Basecoat.pdf",
+            "productName": "Basecoat",
+            "manufacturer": "Akzonobel Sikkens",
+            "status": "success",
+            "sdsId": "68f8f821bfb6e7e698ecd26d"
+        }
+    ]
+}
+2025-10-22 20:58:13 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:58:13 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:58:13 [main] INFO  
+✅ SDS processing complete.

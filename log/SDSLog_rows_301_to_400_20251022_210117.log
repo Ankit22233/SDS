@@ -1,0 +1,1839 @@
+2025-10-22 21:01:17 [main] INFO  🔹 Processing Excel rows 301 to 400
+2025-10-22 21:01:18 [main] INFO  
+🔹 Processing row 301: Akzonobel Sikkens - Colorbuild plus sealer protector
+2025-10-22 21:01:26 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:01:26 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Akzonobel Sikkens-Colorbuild plus sealer protector.pdf",
+            "productName": "Colorbuild plus sealer protector",
+            "manufacturer": "Akzonobel Sikkens",
+            "status": "success",
+            "sdsId": "68f8f8e2bfb6e7e698ecd27b"
+        }
+    ]
+}
+2025-10-22 21:01:26 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:01:26 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:01:26 [main] INFO  
+🔹 Processing row 302: Akzonobel Sikkens - M600 surface cleaner
+2025-10-22 21:01:36 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:01:36 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Akzonobel Sikkens-M600 surface cleaner.pdf",
+            "productName": "M600 surface cleaner",
+            "manufacturer": "Akzonobel Sikkens",
+            "status": "success",
+            "sdsId": "68f8f8ecbfb6e7e698ecd280"
+        }
+    ]
+}
+2025-10-22 21:01:36 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:01:36 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:01:36 [main] INFO  
+🔹 Processing row 303: Akzonobel Sikkens - Sealer reducer slow
+2025-10-22 21:01:36 [main] WARN  ⚠️ Download failed for row 303
+2025-10-22 21:01:36 [main] INFO  
+🔹 Processing row 304: Akzonobel Sikkens - underhood additive
+2025-10-22 21:01:41 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:01:41 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Akzonobel Sikkens-Underhood additive.pdf",
+            "productName": "Underhood additive",
+            "manufacturer": "Akzonobel Sikkens",
+            "status": "success",
+            "sdsId": "68f8f8f1bfb6e7e698ecd285"
+        }
+    ]
+}
+2025-10-22 21:01:41 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:01:41 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:01:41 [main] INFO  
+🔹 Processing row 305: Akzonobel Sikkens - washprimer
+2025-10-22 21:01:47 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:01:47 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Akzonobel Sikkens-Washprimer.pdf",
+            "productName": "Washprimer",
+            "manufacturer": "Akzonobel Sikkens",
+            "status": "success",
+            "sdsId": "68f8f8f7bfb6e7e698ecd28a"
+        }
+    ]
+}
+2025-10-22 21:01:47 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:01:47 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:01:47 [main] INFO  
+🔹 Processing row 306: Al's - Bedliner kit
+2025-10-22 21:01:52 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:01:52 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Al's-Bedliner kit.pdf",
+            "productName": "Bedliner kit",
+            "manufacturer": "Al's",
+            "status": "success",
+            "sdsId": "68f8f8fcbfb6e7e698ecd28f"
+        }
+    ]
+}
+2025-10-22 21:01:52 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:01:52 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:01:52 [main] INFO  
+🔹 Processing row 307: Albert Emperle - flat enamel
+2025-10-22 21:01:57 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:01:57 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Albert Emperle-Flat enamel.pdf",
+            "productName": "Flat enamel",
+            "manufacturer": "Albert Emperle",
+            "status": "success",
+            "sdsId": "68f8f901bfb6e7e698ecd294"
+        }
+    ]
+}
+2025-10-22 21:01:57 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:01:57 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:01:57 [main] INFO  
+🔹 Processing row 308: All Surface - fabric sealant
+2025-10-22 21:02:05 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:02:05 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "All Surface-Fabric sealant.pdf",
+            "productName": "Fabric sealant",
+            "manufacturer": "All Surface",
+            "status": "success",
+            "sdsId": "68f8f909bfb6e7e698ecd299"
+        }
+    ]
+}
+2025-10-22 21:02:05 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:02:05 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:02:05 [main] INFO  
+🔹 Processing row 309: All Surface - leather & vinyl sealant
+2025-10-22 21:02:10 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:02:10 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "All Surface-Leather & vinyl sealant.pdf",
+            "productName": "Leather & vinyl sealant",
+            "manufacturer": "All Surface",
+            "status": "success",
+            "sdsId": "68f8f90ebfb6e7e698ecd29e"
+        }
+    ]
+}
+2025-10-22 21:02:10 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:02:10 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:02:10 [main] INFO  
+🔹 Processing row 310: Alpha Fry - electrical repair solder
+2025-10-22 21:02:16 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:02:16 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Alpha Fry-Electrical repair solder.pdf",
+            "productName": "Electrical repair solder",
+            "manufacturer": "Alpha Fry",
+            "status": "success",
+            "sdsId": "68f8f914bfb6e7e698ecd2a3"
+        }
+    ]
+}
+2025-10-22 21:02:16 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:02:16 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:02:16 [main] INFO  
+🔹 Processing row 311: Ambertech - Penetrating Spray Lubricant
+2025-10-22 21:02:21 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:02:21 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Ambertech-Penetrating Spray Lubricant.pdf",
+            "productName": "Penetrating Spray Lubricant",
+            "manufacturer": "Ambertech",
+            "status": "success",
+            "sdsId": "68f8f919bfb6e7e698ecd2a8"
+        }
+    ]
+}
+2025-10-22 21:02:21 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:02:21 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:02:21 [main] INFO  
+🔹 Processing row 312: AntiSeize - thread lube
+2025-10-22 21:02:26 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:02:26 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AntiSeize-Thread lube.pdf",
+            "productName": "Thread lube",
+            "manufacturer": "AntiSeize",
+            "status": "success",
+            "sdsId": "68f8f91ebfb6e7e698ecd2ad"
+        }
+    ]
+}
+2025-10-22 21:02:26 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:02:26 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:02:26 [main] INFO  
+🔹 Processing row 313: Aqua Charge - windshield wash concentrate
+2025-10-22 21:02:32 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:02:32 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Aqua Charge-Windshield wash concentrate.pdf",
+            "productName": "Windshield wash concentrate",
+            "manufacturer": "Aqua Charge",
+            "status": "success",
+            "sdsId": "68f8f924bfb6e7e698ecd2b2"
+        }
+    ]
+}
+2025-10-22 21:02:32 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:02:32 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:02:32 [main] INFO  
+🔹 Processing row 314: Aquabase - base coat
+2025-10-22 21:02:37 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:02:37 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Aquabase-Base coat.pdf",
+            "productName": "Base coat",
+            "manufacturer": "Aquabase",
+            "status": "success",
+            "sdsId": "68f8f929bfb6e7e698ecd2b7"
+        }
+    ]
+}
+2025-10-22 21:02:37 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:02:37 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:02:37 [main] INFO  
+🔹 Processing row 315: Aquabase - hardener
+2025-10-22 21:02:42 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:02:42 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Aquabase-Hardener.pdf",
+            "productName": "Hardener",
+            "manufacturer": "Aquabase",
+            "status": "success",
+            "sdsId": "68f8f92ebfb6e7e698ecd2bc"
+        }
+    ]
+}
+2025-10-22 21:02:42 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:02:42 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:02:42 [main] INFO  
+🔹 Processing row 316: Aquabase - sealer
+2025-10-22 21:02:47 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:02:47 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Aquabase-Sealer.pdf",
+            "productName": "Sealer",
+            "manufacturer": "Aquabase",
+            "status": "success",
+            "sdsId": "68f8f933bfb6e7e698ecd2c1"
+        }
+    ]
+}
+2025-10-22 21:02:47 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:02:47 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:02:47 [main] INFO  
+🔹 Processing row 317: Aquabase - thinner
+2025-10-22 21:02:52 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:02:52 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Aquabase-Thinner.pdf",
+            "productName": "Thinner",
+            "manufacturer": "Aquabase",
+            "status": "success",
+            "sdsId": "68f8f938bfb6e7e698ecd2c6"
+        }
+    ]
+}
+2025-10-22 21:02:52 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:02:52 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:02:52 [main] INFO  
+🔹 Processing row 318: Ardex - 4212 Seal-B
+2025-10-22 21:02:57 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:02:57 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Ardex-4212 Seal-B.pdf",
+            "productName": "4212 Seal-B",
+            "manufacturer": "Ardex",
+            "status": "success",
+            "sdsId": "68f8f93dbfb6e7e698ecd2cb"
+        }
+    ]
+}
+2025-10-22 21:02:57 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:02:57 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:02:57 [main] INFO  
+🔹 Processing row 319: Ardex - foam rug & fabric cleaner
+2025-10-22 21:03:02 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:03:02 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Ardex-Foam rug & fabric cleaner.pdf",
+            "productName": "Foam rug & fabric cleaner",
+            "manufacturer": "Ardex",
+            "status": "success",
+            "sdsId": "68f8f942bfb6e7e698ecd2d0"
+        }
+    ]
+}
+2025-10-22 21:03:02 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:03:02 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:03:02 [main] INFO  
+🔹 Processing row 320: Ardex - Hard at It
+2025-10-22 21:03:06 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:03:06 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Ardex-Hard at It.pdf",
+            "productName": "Hard at It",
+            "manufacturer": "Ardex",
+            "status": "success",
+            "sdsId": "68f8f946bfb6e7e698ecd2d5"
+        }
+    ]
+}
+2025-10-22 21:03:06 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:03:06 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:03:06 [main] INFO  
+🔹 Processing row 321: Ardex - new wave interior
+2025-10-22 21:03:11 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:03:11 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Ardex-New wave interior.pdf",
+            "productName": "New wave interior",
+            "manufacturer": "Ardex",
+            "status": "success",
+            "sdsId": "68f8f94bbfb6e7e698ecd2da"
+        }
+    ]
+}
+2025-10-22 21:03:11 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:03:11 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:03:11 [main] INFO  
+🔹 Processing row 322: Ardex - new wave multipurpose
+2025-10-22 21:03:17 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:03:17 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Ardex-New wave multipurpose.pdf",
+            "productName": "New wave multipurpose",
+            "manufacturer": "Ardex",
+            "status": "success",
+            "sdsId": "68f8f951bfb6e7e698ecd2df"
+        }
+    ]
+}
+2025-10-22 21:03:17 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:03:17 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:03:17 [main] INFO  
+🔹 Processing row 323: Ardex - pearl lusterizing polish
+2025-10-22 21:03:22 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:03:22 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Ardex-Pearl lusterizing polish.pdf",
+            "productName": "Pearl lusterizing polish",
+            "manufacturer": "Ardex",
+            "status": "success",
+            "sdsId": "68f8f956bfb6e7e698ecd2e4"
+        }
+    ]
+}
+2025-10-22 21:03:22 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:03:22 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:03:22 [main] INFO  
+🔹 Processing row 324: Ardex - pet control
+2025-10-22 21:03:26 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:03:26 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Ardex-Pet control.pdf",
+            "productName": "Pet control",
+            "manufacturer": "Ardex",
+            "status": "success",
+            "sdsId": "68f8f95abfb6e7e698ecd2e9"
+        }
+    ]
+}
+2025-10-22 21:03:26 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:03:27 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:03:27 [main] INFO  
+🔹 Processing row 325: Ardex - Stereo Glaze #2 (4211)
+2025-10-22 21:03:33 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:03:33 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Ardex-Stereo Glaze #2 (4211).pdf",
+            "productName": "Stereo Glaze #2 (4211)",
+            "manufacturer": "Ardex",
+            "status": "success",
+            "sdsId": "68f8f960bfb6e7e698ecd2ee"
+        }
+    ]
+}
+2025-10-22 21:03:33 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:03:33 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:03:33 [main] INFO  
+🔹 Processing row 326: Ardi - coolant
+2025-10-22 21:03:38 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:03:38 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Ardi-Coolant.pdf",
+            "productName": "Coolant",
+            "manufacturer": "Ardi",
+            "status": "success",
+            "sdsId": "68f8f966bfb6e7e698ecd2f3"
+        }
+    ]
+}
+2025-10-22 21:03:38 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:03:38 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:03:38 [main] INFO  
+🔹 Processing row 327: Argon - Argon
+2025-10-22 21:03:43 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:03:43 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Argon-Argon.pdf",
+            "productName": "Argon",
+            "manufacturer": "Argon",
+            "status": "success",
+            "sdsId": "68f8f96bbfb6e7e698ecd2f8"
+        }
+    ]
+}
+2025-10-22 21:03:43 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:03:43 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:03:43 [main] INFO  
+🔹 Processing row 328: Arm & Hammer - Sodium Bicarbonate Indistrial Grade
+2025-10-22 21:03:50 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:03:50 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Arm & Hammer-Sodium Bicarbonate Indistrial Grade.pdf",
+            "productName": "Sodium Bicarbonate Indistrial Grade",
+            "manufacturer": "Arm & Hammer",
+            "status": "success",
+            "sdsId": "68f8f972bfb6e7e698ecd2fd"
+        }
+    ]
+}
+2025-10-22 21:03:50 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:03:50 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:03:50 [main] INFO  
+🔹 Processing row 329: ArmChem - Buster
+2025-10-22 21:03:56 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:03:56 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "ArmChem-Buster.pdf",
+            "productName": "Buster",
+            "manufacturer": "ArmChem",
+            "status": "success",
+            "sdsId": "68f8f978bfb6e7e698ecd302"
+        }
+    ]
+}
+2025-10-22 21:03:56 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:03:56 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:03:56 [main] INFO  
+🔹 Processing row 330: ArmChem - De-Icer
+2025-10-22 21:04:02 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:04:02 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "ArmChem-De-Icer.pdf",
+            "productName": "De-Icer",
+            "manufacturer": "ArmChem",
+            "status": "success",
+            "sdsId": "68f8f97dbfb6e7e698ecd307"
+        }
+    ]
+}
+2025-10-22 21:04:02 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:04:02 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:04:02 [main] INFO  
+🔹 Processing row 331: Armor All - wipes
+2025-10-22 21:04:07 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:04:07 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Armor All-Wipes.pdf",
+            "productName": "Wipes",
+            "manufacturer": "Armor All",
+            "status": "success",
+            "sdsId": "68f8f983bfb6e7e698ecd30c"
+        }
+    ]
+}
+2025-10-22 21:04:07 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:04:07 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:04:07 [main] INFO  
+🔹 Processing row 332: Armor All - Bug & Tar
+2025-10-22 21:04:12 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:04:12 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Armor All-Bug & Tar.pdf",
+            "productName": "Bug & Tar",
+            "manufacturer": "Armor All",
+            "status": "success",
+            "sdsId": "68f8f988bfb6e7e698ecd311"
+        }
+    ]
+}
+2025-10-22 21:04:12 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:04:12 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:04:12 [main] INFO  
+🔹 Processing row 333: Armor All - cleaner
+2025-10-22 21:04:18 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:04:18 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Armor All-Cleaner.pdf",
+            "productName": "Cleaner",
+            "manufacturer": "Armor All",
+            "status": "success",
+            "sdsId": "68f8f98dbfb6e7e698ecd316"
+        }
+    ]
+}
+2025-10-22 21:04:18 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:04:18 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:04:18 [main] INFO  
+🔹 Processing row 334: armor all - cleaning wipes
+2025-10-22 21:04:24 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:04:24 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Armor all-Cleaning wipes.pdf",
+            "productName": "Cleaning wipes",
+            "manufacturer": "Armor all",
+            "status": "success",
+            "sdsId": "68f8f994bfb6e7e698ecd31b"
+        }
+    ]
+}
+2025-10-22 21:04:24 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:04:24 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:04:24 [main] INFO  
+🔹 Processing row 335: Armor All - Interior
+2025-10-22 21:04:29 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:04:29 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Armor All-Interior.pdf",
+            "productName": "Interior",
+            "manufacturer": "Armor All",
+            "status": "success",
+            "sdsId": "68f8f999bfb6e7e698ecd320"
+        }
+    ]
+}
+2025-10-22 21:04:29 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:04:29 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:04:29 [main] INFO  
+🔹 Processing row 336: Armor All - multi-purpose
+2025-10-22 21:04:34 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:04:34 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Armor All-Multi-purpose.pdf",
+            "productName": "Multi-purpose",
+            "manufacturer": "Armor All",
+            "status": "success",
+            "sdsId": "68f8f99ebfb6e7e698ecd325"
+        }
+    ]
+}
+2025-10-22 21:04:34 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:04:34 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:04:34 [main] INFO  
+🔹 Processing row 337: Armor All - original
+2025-10-22 21:04:39 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:04:39 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Armor All-Original.pdf",
+            "productName": "Original",
+            "manufacturer": "Armor All",
+            "status": "success",
+            "sdsId": "68f8f9a3bfb6e7e698ecd32a"
+        }
+    ]
+}
+2025-10-22 21:04:39 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:04:39 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:04:39 [main] INFO  
+🔹 Processing row 338: Armor All - outlast trim & plastic restorer
+2025-10-22 21:04:45 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:04:45 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Armor All-Outlast trim & plastic restorer.pdf",
+            "productName": "Outlast trim & plastic restorer",
+            "manufacturer": "Armor All",
+            "status": "success",
+            "sdsId": "68f8f9a8bfb6e7e698ecd32f"
+        }
+    ]
+}
+2025-10-22 21:04:45 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:04:45 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:04:45 [main] INFO  
+🔹 Processing row 339: Armor All - protectant wipes
+2025-10-22 21:04:50 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:04:50 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Armor All-Protectant wipes.pdf",
+            "productName": "Protectant wipes",
+            "manufacturer": "Armor All",
+            "status": "success",
+            "sdsId": "68f8f9aebfb6e7e698ecd334"
+        }
+    ]
+}
+2025-10-22 21:04:50 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:04:50 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:04:50 [main] INFO  
+🔹 Processing row 340: Armor All - pump spray car refresh
+2025-10-22 21:04:56 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:04:56 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Armor All-Pump spray car refresh.pdf",
+            "productName": "Pump spray car refresh",
+            "manufacturer": "Armor All",
+            "status": "success",
+            "sdsId": "68f8f9b4bfb6e7e698ecd339"
+        }
+    ]
+}
+2025-10-22 21:04:56 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:04:56 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:04:56 [main] INFO  
+🔹 Processing row 341: Armor All - Spray
+2025-10-22 21:05:01 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:05:01 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Armor All-Spray.pdf",
+            "productName": "Spray",
+            "manufacturer": "Armor All",
+            "status": "success",
+            "sdsId": "68f8f9b9bfb6e7e698ecd33e"
+        }
+    ]
+}
+2025-10-22 21:05:01 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:05:01 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:05:01 [main] INFO  
+🔹 Processing row 342: Armor All - tire foam
+2025-10-22 21:05:06 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:05:06 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Armor All-Tire foam.pdf",
+            "productName": "Tire foam",
+            "manufacturer": "Armor All",
+            "status": "success",
+            "sdsId": "68f8f9bebfb6e7e698ecd343"
+        }
+    ]
+}
+2025-10-22 21:05:06 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:05:06 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:05:06 [main] INFO  
+🔹 Processing row 343: Armor All - wash & wax
+2025-10-22 21:05:11 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:05:11 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Armor All-Wash & wax.pdf",
+            "productName": "Wash & wax",
+            "manufacturer": "Armor All",
+            "status": "success",
+            "sdsId": "68f8f9c3bfb6e7e698ecd348"
+        }
+    ]
+}
+2025-10-22 21:05:11 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:05:11 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:05:11 [main] INFO  
+🔹 Processing row 344: Armstrong - Floor Tile Adhesive
+2025-10-22 21:05:17 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:05:17 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Armstrong-Floor Tile Adhesive.pdf",
+            "productName": "Floor Tile Adhesive",
+            "manufacturer": "Armstrong",
+            "status": "success",
+            "sdsId": "68f8f9c9bfb6e7e698ecd34d"
+        }
+    ]
+}
+2025-10-22 21:05:17 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:05:17 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:05:17 [main] INFO  
+🔹 Processing row 345: ATF +4 - ATF +4
+2025-10-22 21:05:23 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:05:23 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "ATF +4-ATF +4.pdf",
+            "productName": "ATF +4",
+            "manufacturer": "ATF +4",
+            "status": "success",
+            "sdsId": "68f8f9cfbfb6e7e698ecd352"
+        }
+    ]
+}
+2025-10-22 21:05:23 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:05:23 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:05:23 [main] INFO  
+🔹 Processing row 346: Audi - blue jean dye
+2025-10-22 21:05:36 [main] WARN  ⚠️ Download failed for row 346
+2025-10-22 21:05:36 [main] INFO  
+🔹 Processing row 347: Audi - car shine
+2025-10-22 21:05:41 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:05:41 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Audi-Car shine.pdf",
+            "productName": "Car shine",
+            "manufacturer": "Audi",
+            "status": "success",
+            "sdsId": "68f8f9e1bfb6e7e698ecd357"
+        }
+    ]
+}
+2025-10-22 21:05:41 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:05:41 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:05:41 [main] INFO  
+🔹 Processing row 348: Audi - convertible top protectant
+2025-10-22 21:05:46 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:05:46 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Audi-Convertible top protectant.pdf",
+            "productName": "Convertible top protectant",
+            "manufacturer": "Audi",
+            "status": "success",
+            "sdsId": "68f8f9e6bfb6e7e698ecd35c"
+        }
+    ]
+}
+2025-10-22 21:05:46 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:05:46 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:05:46 [main] INFO  
+🔹 Processing row 349: Audi - coolant antifreeze
+2025-10-22 21:05:51 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:05:51 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Audi-Coolant antifreeze.pdf",
+            "productName": "Coolant antifreeze",
+            "manufacturer": "Audi",
+            "status": "success",
+            "sdsId": "68f8f9ebbfb6e7e698ecd361"
+        }
+    ]
+}
+2025-10-22 21:05:51 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:05:51 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:05:51 [main] INFO  
+🔹 Processing row 350: Audi - EG Glycerin
+2025-10-22 21:05:56 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:05:56 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Audi-EG Glycerin.pdf",
+            "productName": "EG Glycerin",
+            "manufacturer": "Audi",
+            "status": "success",
+            "sdsId": "68f8f9f0bfb6e7e698ecd366"
+        }
+    ]
+}
+2025-10-22 21:05:56 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:05:56 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:05:56 [main] INFO  
+🔹 Processing row 351: Audi - high tack gel lubricant
+2025-10-22 21:06:02 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:06:02 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Audi-High tack gel lubricant.pdf",
+            "productName": "High tack gel lubricant",
+            "manufacturer": "Audi",
+            "status": "success",
+            "sdsId": "68f8f9f5bfb6e7e698ecd36b"
+        }
+    ]
+}
+2025-10-22 21:06:02 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:06:02 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:06:02 [main] INFO  
+🔹 Processing row 352: Audi - insect remover
+2025-10-22 21:06:07 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:06:07 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Audi-Insect remover.pdf",
+            "productName": "Insect remover",
+            "manufacturer": "Audi",
+            "status": "success",
+            "sdsId": "68f8f9fbbfb6e7e698ecd370"
+        }
+    ]
+}
+2025-10-22 21:06:07 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:06:07 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:06:07 [main] INFO  
+🔹 Processing row 353: Audi - interior cleaner
+2025-10-22 21:06:12 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:06:12 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Audi-Interior cleaner.pdf",
+            "productName": "Interior cleaner",
+            "manufacturer": "Audi",
+            "status": "success",
+            "sdsId": "68f8fa00bfb6e7e698ecd375"
+        }
+    ]
+}
+2025-10-22 21:06:12 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:06:12 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:06:12 [main] INFO  
+🔹 Processing row 354: Audi - Lithium grease
+2025-10-22 21:06:18 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:06:18 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Audi-Lithium grease.pdf",
+            "productName": "Lithium grease",
+            "manufacturer": "Audi",
+            "status": "success",
+            "sdsId": "68f8fa06bfb6e7e698ecd37a"
+        }
+    ]
+}
+2025-10-22 21:06:18 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:06:18 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:06:18 [main] INFO  
+🔹 Processing row 355: Audi - rust penetrant & lubricant
+2025-10-22 21:06:24 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:06:24 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Audi-Rust penetrant & lubricant.pdf",
+            "productName": "Rust penetrant & lubricant",
+            "manufacturer": "Audi",
+            "status": "success",
+            "sdsId": "68f8fa0bbfb6e7e698ecd37f"
+        }
+    ]
+}
+2025-10-22 21:06:24 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:06:24 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:06:24 [main] INFO  
+🔹 Processing row 356: Audi - special anti-friction agent
+2025-10-22 21:06:29 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:06:29 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Audi-Special anti-friction agent.pdf",
+            "productName": "Special anti-friction agent",
+            "manufacturer": "Audi",
+            "status": "success",
+            "sdsId": "68f8fa11bfb6e7e698ecd384"
+        }
+    ]
+}
+2025-10-22 21:06:29 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:06:29 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:06:29 [main] INFO  
+🔹 Processing row 357: Audi - tire fitting paste
+2025-10-22 21:06:34 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:06:34 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Audi-Tire fitting paste.pdf",
+            "productName": "Tire fitting paste",
+            "manufacturer": "Audi",
+            "status": "success",
+            "sdsId": "68f8fa16bfb6e7e698ecd389"
+        }
+    ]
+}
+2025-10-22 21:06:34 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:06:34 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:06:34 [main] INFO  
+🔹 Processing row 358: Auto Butler - premier paint protection II
+2025-10-22 21:06:39 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:06:39 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Auto Butler-Premier paint protection II.pdf",
+            "productName": "Premier paint protection II",
+            "manufacturer": "Auto Butler",
+            "status": "success",
+            "sdsId": "68f8fa1bbfb6e7e698ecd38e"
+        }
+    ]
+}
+2025-10-22 21:06:39 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:06:39 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:06:39 [main] INFO  
+🔹 Processing row 359: Auto Magic - 49 Body Shine
+2025-10-22 21:06:44 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:06:44 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Auto Magic-49 Body Shine.pdf",
+            "productName": "49 Body Shine",
+            "manufacturer": "Auto Magic",
+            "status": "success",
+            "sdsId": "68f8fa20bfb6e7e698ecd393"
+        }
+    ]
+}
+2025-10-22 21:06:44 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:06:44 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:06:44 [main] INFO  
+🔹 Processing row 360: Auto Magic - banana magic
+2025-10-22 21:06:48 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:06:48 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Auto Magic-Banana magic.pdf",
+            "productName": "Banana magic",
+            "manufacturer": "Auto Magic",
+            "status": "success",
+            "sdsId": "68f8fa24bfb6e7e698ecd398"
+        }
+    ]
+}
+2025-10-22 21:06:48 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:06:48 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:06:48 [main] INFO  
+🔹 Processing row 361: Auto Magic - black finishing glaze
+2025-10-22 21:06:54 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:06:54 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Auto Magic-Black finishing glaze.pdf",
+            "productName": "Black finishing glaze",
+            "manufacturer": "Auto Magic",
+            "status": "success",
+            "sdsId": "68f8fa2abfb6e7e698ecd39d"
+        }
+    ]
+}
+2025-10-22 21:06:54 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:06:54 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:06:54 [main] INFO  
+🔹 Processing row 362: Auto Magic - Body Shine
+2025-10-22 21:07:00 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:07:00 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Auto Magic-Body Shine.pdf",
+            "productName": "Body Shine",
+            "manufacturer": "Auto Magic",
+            "status": "success",
+            "sdsId": "68f8fa30bfb6e7e698ecd3a2"
+        }
+    ]
+}
+2025-10-22 21:07:00 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:07:00 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:07:00 [main] INFO  
+🔹 Processing row 363: Auto Magic - ceramic magic
+2025-10-22 21:07:05 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:07:05 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Auto Magic-Ceramic magic.pdf",
+            "productName": "Ceramic magic",
+            "manufacturer": "Auto Magic",
+            "status": "success",
+            "sdsId": "68f8fa35bfb6e7e698ecd3a7"
+        }
+    ]
+}
+2025-10-22 21:07:05 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:07:05 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:07:05 [main] INFO  
+🔹 Processing row 364: Auto Magic - cherry bubbles
+2025-10-22 21:07:09 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:07:09 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Auto Magic-Cherry bubbles.pdf",
+            "productName": "Cherry bubbles",
+            "manufacturer": "Auto Magic",
+            "status": "success",
+            "sdsId": "68f8fa39bfb6e7e698ecd3ac"
+        }
+    ]
+}
+2025-10-22 21:07:09 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:07:09 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:07:09 [main] INFO  
+🔹 Processing row 365: Auto Magic - EZ Beads
+2025-10-22 21:07:15 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:07:15 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Auto Magic-EZ Beads.pdf",
+            "productName": "EZ Beads",
+            "manufacturer": "Auto Magic",
+            "status": "success",
+            "sdsId": "68f8fa3ebfb6e7e698ecd3b1"
+        }
+    ]
+}
+2025-10-22 21:07:15 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:07:15 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:07:15 [main] INFO  
+🔹 Processing row 366: Auto Magic - fabric & carpet cleaner
+2025-10-22 21:07:20 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:07:20 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Auto Magic-Fabric & carpet cleaner.pdf",
+            "productName": "Fabric & carpet cleaner",
+            "manufacturer": "Auto Magic",
+            "status": "success",
+            "sdsId": "68f8fa44bfb6e7e698ecd3b6"
+        }
+    ]
+}
+2025-10-22 21:07:20 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:07:20 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:07:20 [main] INFO  
+🔹 Processing row 367: Auto Magic - foam finish
+2025-10-22 21:07:25 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:07:25 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Auto Magic-Foam finish.pdf",
+            "productName": "Foam finish",
+            "manufacturer": "Auto Magic",
+            "status": "success",
+            "sdsId": "68f8fa49bfb6e7e698ecd3bb"
+        }
+    ]
+}
+2025-10-22 21:07:25 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:07:25 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:07:25 [main] INFO  
+🔹 Processing row 368: Auto Magic - Instant Shine
+2025-10-22 21:07:30 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:07:30 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Auto Magic-Instant Shine.pdf",
+            "productName": "Instant Shine",
+            "manufacturer": "Auto Magic",
+            "status": "success",
+            "sdsId": "68f8fa4ebfb6e7e698ecd3c0"
+        }
+    ]
+}
+2025-10-22 21:07:30 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:07:30 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:07:30 [main] INFO  
+🔹 Processing row 369: Auto Magic - PC-1 compound
+2025-10-22 21:07:36 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:07:36 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Auto Magic-PC-1 compound.pdf",
+            "productName": "PC-1 compound",
+            "manufacturer": "Auto Magic",
+            "status": "success",
+            "sdsId": "68f8fa54bfb6e7e698ecd3c5"
+        }
+    ]
+}
+2025-10-22 21:07:36 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:07:36 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:07:36 [main] INFO  
+🔹 Processing row 370: Auto Magic - PC-2 compound
+2025-10-22 21:07:41 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:07:41 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Auto Magic-PC-2 compound.pdf",
+            "productName": "PC-2 compound",
+            "manufacturer": "Auto Magic",
+            "status": "success",
+            "sdsId": "68f8fa59bfb6e7e698ecd3ca"
+        }
+    ]
+}
+2025-10-22 21:07:41 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:07:41 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:07:41 [main] INFO  
+🔹 Processing row 371: Auto Magic - PC-3 final finish
+2025-10-22 21:07:47 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:07:47 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Auto Magic-PC-3 final finish.pdf",
+            "productName": "PC-3 final finish",
+            "manufacturer": "Auto Magic",
+            "status": "success",
+            "sdsId": "68f8fa5fbfb6e7e698ecd3cf"
+        }
+    ]
+}
+2025-10-22 21:07:47 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:07:47 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:07:47 [main] INFO  
+🔹 Processing row 372: Auto Magic - pro red degreaser
+2025-10-22 21:07:53 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:07:53 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Auto Magic-Pro red degreaser.pdf",
+            "productName": "Pro red degreaser",
+            "manufacturer": "Auto Magic",
+            "status": "success",
+            "sdsId": "68f8fa65bfb6e7e698ecd3d4"
+        }
+    ]
+}
+2025-10-22 21:07:53 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:07:53 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:07:53 [main] INFO  
+🔹 Processing row 373: Auto Magic - risk free compound
+2025-10-22 21:07:53 [main] WARN  ⚠️ Download failed for row 373
+2025-10-22 21:07:53 [main] INFO  
+🔹 Processing row 374: Auto Magic - Rubbing Compound PC-1
+2025-10-22 21:07:58 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:07:58 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Auto Magic-Rubbing Compound PC-1.pdf",
+            "productName": "Rubbing Compound PC-1",
+            "manufacturer": "Auto Magic",
+            "status": "success",
+            "sdsId": "68f8fa6abfb6e7e698ecd3d9"
+        }
+    ]
+}
+2025-10-22 21:07:58 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:07:58 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:07:58 [main] INFO  
+🔹 Processing row 375: Auto Magic - Rubbing Compound PC-2
+2025-10-22 21:08:03 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:08:03 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Auto Magic-Rubbing Compound PC-2.pdf",
+            "productName": "Rubbing Compound PC-2",
+            "manufacturer": "Auto Magic",
+            "status": "success",
+            "sdsId": "68f8fa6fbfb6e7e698ecd3de"
+        }
+    ]
+}
+2025-10-22 21:08:03 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:08:03 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:08:03 [main] INFO  
+🔹 Processing row 376: Auto Magic - surface magic
+2025-10-22 21:08:09 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:08:09 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Auto Magic-Surface magic.pdf",
+            "productName": "Surface magic",
+            "manufacturer": "Auto Magic",
+            "status": "success",
+            "sdsId": "68f8fa75bfb6e7e698ecd3e3"
+        }
+    ]
+}
+2025-10-22 21:08:09 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:08:09 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:08:09 [main] INFO  
+🔹 Processing row 377: Auto Magic - swirl remover
+2025-10-22 21:08:14 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:08:14 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Auto Magic-Swirl remover.pdf",
+            "productName": "Swirl remover",
+            "manufacturer": "Auto Magic",
+            "status": "success",
+            "sdsId": "68f8fa7abfb6e7e698ecd3e8"
+        }
+    ]
+}
+2025-10-22 21:08:14 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:08:14 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:08:14 [main] INFO  
+🔹 Processing row 378: Auto Magic - watermelon magic mist
+2025-10-22 21:08:19 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:08:19 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Auto Magic-Watermelon magic mist.pdf",
+            "productName": "Watermelon magic mist",
+            "manufacturer": "Auto Magic",
+            "status": "success",
+            "sdsId": "68f8fa7fbfb6e7e698ecd3ed"
+        }
+    ]
+}
+2025-10-22 21:08:19 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:08:19 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:08:19 [main] INFO  
+🔹 Processing row 379: Auto Magic - XP Citrus
+2025-10-22 21:08:25 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:08:25 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Auto Magic-XP Citrus.pdf",
+            "productName": "XP Citrus",
+            "manufacturer": "Auto Magic",
+            "status": "success",
+            "sdsId": "68f8fa85bfb6e7e698ecd3f2"
+        }
+    ]
+}
+2025-10-22 21:08:25 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:08:25 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:08:25 [main] INFO  
+🔹 Processing row 380: Auto Magic - XP Cool Blue High Gloss Dressing
+2025-10-22 21:08:30 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:08:30 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Auto Magic-XP Cool Blue High Gloss Dressing.pdf",
+            "productName": "XP Cool Blue High Gloss Dressing",
+            "manufacturer": "Auto Magic",
+            "status": "success",
+            "sdsId": "68f8fa8abfb6e7e698ecd3f7"
+        }
+    ]
+}
+2025-10-22 21:08:30 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:08:30 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:08:30 [main] INFO  
+🔹 Processing row 381: Auto Scents - mango tango
+2025-10-22 21:08:36 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:08:36 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Auto Scents-Mango tango.pdf",
+            "productName": "Mango tango",
+            "manufacturer": "Auto Scents",
+            "status": "success",
+            "sdsId": "68f8fa8fbfb6e7e698ecd3fc"
+        }
+    ]
+}
+2025-10-22 21:08:36 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:08:36 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:08:36 [main] INFO  
+🔹 Processing row 382: Auto Solutions - battery clean
+2025-10-22 21:08:40 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:08:40 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Auto Solutions-Battery clean.pdf",
+            "productName": "Battery clean",
+            "manufacturer": "Auto Solutions",
+            "status": "success",
+            "sdsId": "68f8fa94bfb6e7e698ecd401"
+        }
+    ]
+}
+2025-10-22 21:08:40 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:08:40 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:08:40 [main] INFO  
+🔹 Processing row 383: Auto Solutions - battery protector
+2025-10-22 21:08:46 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:08:46 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Auto Solutions-Battery protector.pdf",
+            "productName": "Battery protector",
+            "manufacturer": "Auto Solutions",
+            "status": "success",
+            "sdsId": "68f8fa9abfb6e7e698ecd406"
+        }
+    ]
+}
+2025-10-22 21:08:46 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:08:46 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:08:46 [main] INFO  
+🔹 Processing row 384: Auto solutions - trust it
+2025-10-22 21:08:51 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:08:51 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Auto solutions-Trust it.pdf",
+            "productName": "Trust it",
+            "manufacturer": "Auto solutions",
+            "status": "success",
+            "sdsId": "68f8fa9fbfb6e7e698ecd40e"
+        }
+    ]
+}
+2025-10-22 21:08:51 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:08:51 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:08:51 [main] INFO  
+🔹 Processing row 385: Auto Solutions - Trust It Penetrating Oil with Additive T
+2025-10-22 21:08:56 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:08:56 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Auto Solutions-Trust It Penetrating Oil with Additive T.pdf",
+            "productName": "Trust It Penetrating Oil with Additive T",
+            "manufacturer": "Auto Solutions",
+            "status": "success",
+            "sdsId": "68f8faa4bfb6e7e698ecd413"
+        }
+    ]
+}
+2025-10-22 21:08:56 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:08:56 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:08:56 [main] INFO  
+🔹 Processing row 386: Auto Works - Badasid
+2025-10-22 21:08:56 [main] WARN  ⚠️ Download failed for row 386
+2025-10-22 21:08:56 [main] INFO  
+🔹 Processing row 387: Auto Works - hot purple degreaser
+2025-10-22 21:09:01 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:09:01 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Auto Works-Hot purple degreaser.pdf",
+            "productName": "Hot purple degreaser",
+            "manufacturer": "Auto Works",
+            "status": "success",
+            "sdsId": "68f8faa9bfb6e7e698ecd418"
+        }
+    ]
+}
+2025-10-22 21:09:01 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:09:01 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:09:01 [main] INFO  
+🔹 Processing row 388: Auto Works - Hulk
+2025-10-22 21:09:06 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:09:06 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Auto Works-Hulk.pdf",
+            "productName": "Hulk",
+            "manufacturer": "Auto Works",
+            "status": "success",
+            "sdsId": "68f8faaebfb6e7e698ecd41d"
+        }
+    ]
+}
+2025-10-22 21:09:06 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:09:06 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:09:06 [main] INFO  
+🔹 Processing row 389: AUTO ZONE - CARBERATOR CLEANER
+2025-10-22 21:09:11 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:09:11 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AUTO ZONE-CARBERATOR CLEANER.pdf",
+            "productName": "CARBERATOR CLEANER",
+            "manufacturer": "AUTO ZONE",
+            "status": "success",
+            "sdsId": "68f8fab3bfb6e7e698ecd422"
+        }
+    ]
+}
+2025-10-22 21:09:11 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:09:11 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:09:11 [main] INFO  
+🔹 Processing row 390: AUTO ZONE - GEAR OIL
+2025-10-22 21:09:17 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:09:17 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AUTO ZONE-GEAR OIL.pdf",
+            "productName": "GEAR OIL",
+            "manufacturer": "AUTO ZONE",
+            "status": "success",
+            "sdsId": "68f8fab9bfb6e7e698ecd427"
+        }
+    ]
+}
+2025-10-22 21:09:17 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:09:17 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:09:17 [main] INFO  
+🔹 Processing row 391: Autogym - Radiant Wax Polish
+2025-10-22 21:09:23 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:09:23 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Autogym-Radiant Wax Polish.pdf",
+            "productName": "Radiant Wax Polish",
+            "manufacturer": "Autogym",
+            "status": "success",
+            "sdsId": "68f8fabfbfb6e7e698ecd42c"
+        }
+    ]
+}
+2025-10-22 21:09:23 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:09:23 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:09:23 [main] INFO  
+🔹 Processing row 392: AW68 - Aw68 hydraulic oil
+2025-10-22 21:09:28 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:09:28 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "AW68-Aw68 hydraulic oil.pdf",
+            "productName": "Aw68 hydraulic oil",
+            "manufacturer": "AW68",
+            "status": "success",
+            "sdsId": "68f8fac4bfb6e7e698ecd431"
+        }
+    ]
+}
+2025-10-22 21:09:28 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:09:28 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:09:28 [main] INFO  
+🔹 Processing row 393: Axalta - 200 Silicone Remover
+2025-10-22 21:09:33 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:09:33 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Axalta-200 Silicone Remover.pdf",
+            "productName": "200 Silicone Remover",
+            "manufacturer": "Axalta",
+            "status": "success",
+            "sdsId": "68f8fac9bfb6e7e698ecd436"
+        }
+    ]
+}
+2025-10-22 21:09:33 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:09:33 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:09:33 [main] INFO  
+🔹 Processing row 394: Axalta - 210 Silicone Remover Water
+2025-10-22 21:09:38 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:09:38 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Axalta-210 Silicone Remover Water.pdf",
+            "productName": "210 Silicone Remover Water",
+            "manufacturer": "Axalta",
+            "status": "success",
+            "sdsId": "68f8facebfb6e7e698ecd43b"
+        }
+    ]
+}
+2025-10-22 21:09:38 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:09:38 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:09:38 [main] INFO  
+🔹 Processing row 395: Axalta - 275 Plastic Cleaning Solvent
+2025-10-22 21:09:43 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:09:43 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Axalta-275 Plastic Cleaning Solvent.pdf",
+            "productName": "275 Plastic Cleaning Solvent",
+            "manufacturer": "Axalta",
+            "status": "success",
+            "sdsId": "68f8fad3bfb6e7e698ecd440"
+        }
+    ]
+}
+2025-10-22 21:09:43 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:09:43 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:09:43 [main] INFO  
+🔹 Processing row 396: Axalta - Lacquer Thinner (105)
+2025-10-22 21:09:49 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:09:49 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Axalta-Lacquer Thinner (105).pdf",
+            "productName": "Lacquer Thinner (105)",
+            "manufacturer": "Axalta",
+            "status": "success",
+            "sdsId": "68f8fad9bfb6e7e698ecd445"
+        }
+    ]
+}
+2025-10-22 21:09:49 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:09:49 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:09:49 [main] INFO  
+🔹 Processing row 397: Axalta - metal conditioner
+2025-10-22 21:09:54 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:09:54 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Axalta-Metal conditioner.pdf",
+            "productName": "Metal conditioner",
+            "manufacturer": "Axalta",
+            "status": "success",
+            "sdsId": "68f8fadebfb6e7e698ecd44a"
+        }
+    ]
+}
+2025-10-22 21:09:54 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:09:54 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:09:54 [main] INFO  
+🔹 Processing row 398: Azalta - Rival
+2025-10-22 21:10:00 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:10:00 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Azalta-Rival.pdf",
+            "productName": "Rival",
+            "manufacturer": "Azalta",
+            "status": "success",
+            "sdsId": "68f8fae4bfb6e7e698ecd44f"
+        }
+    ]
+}
+2025-10-22 21:10:00 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:10:00 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:10:00 [main] INFO  
+🔹 Processing row 399: B'laster - Penetrating Catalyst
+2025-10-22 21:10:07 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:10:07 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "B'laster-Penetrating Catalyst.pdf",
+            "productName": "Penetrating Catalyst",
+            "manufacturer": "B'laster",
+            "status": "success",
+            "sdsId": "68f8faebbfb6e7e698ecd454"
+        }
+    ]
+}
+2025-10-22 21:10:07 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:10:07 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:10:07 [main] INFO  
+🔹 Processing row 400: Bar Keepers Friend - foam cleaner
+2025-10-22 21:10:15 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 21:10:15 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "Bar Keepers Friend-Foam cleaner.pdf",
+            "productName": "Foam cleaner",
+            "manufacturer": "Bar Keepers Friend",
+            "status": "success",
+            "sdsId": "68f8faf2bfb6e7e698ecd459"
+        }
+    ]
+}
+2025-10-22 21:10:15 [main] INFO  *****************************************************************************************************************
+2025-10-22 21:10:15 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 21:10:15 [main] INFO  
+✅ SDS processing complete.

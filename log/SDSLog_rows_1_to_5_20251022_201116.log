@@ -1,0 +1,18 @@
+2025-10-22 20:11:16 [main] INFO  🔹 Processing Excel rows 1 to 5
+2025-10-22 20:11:18 [main] INFO  
+🔹 Processing row 1: Manufacturer - Product Name
+2025-10-22 20:11:18 [main] WARN  ⚠️ Download failed for row 1
+2025-10-22 20:11:18 [main] INFO  
+🔹 Processing row 2: 200 - emission control clean
+2025-10-22 20:11:26 [main] WARN  ⚠️ Upload failed for row 2
+2025-10-22 20:11:26 [main] INFO  
+🔹 Processing row 3: 303 - Leather cleaner and conditioner
+2025-10-22 20:11:30 [main] WARN  ⚠️ Upload failed for row 3
+2025-10-22 20:11:30 [main] INFO  
+🔹 Processing row 4: 409 - 409 spray
+2025-10-22 20:11:34 [main] WARN  ⚠️ Upload failed for row 4
+2025-10-22 20:11:34 [main] INFO  
+🔹 Processing row 5: 134a - 134a
+2025-10-22 20:11:39 [main] WARN  ⚠️ Upload failed for row 5
+2025-10-22 20:11:39 [main] INFO  
+✅ SDS processing complete.

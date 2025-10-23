@@ -1,0 +1,82 @@
+2025-10-22 20:15:16 [main] INFO  🔹 Processing Excel rows 1 to 5
+2025-10-22 20:15:18 [main] INFO  
+🔹 Processing row 1: Manufacturer - Product Name
+2025-10-22 20:15:18 [main] WARN  ⚠️ Download failed for row 1
+2025-10-22 20:15:18 [main] INFO  
+🔹 Processing row 2: 200 - emission control clean
+2025-10-22 20:15:28 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:15:28 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "200-Emission control clean.pdf",
+            "productName": "Emission control clean",
+            "manufacturer": "200",
+            "status": "success",
+            "sdsId": "68f8ee1cbfb6e7e698eccc75"
+        }
+    ]
+}
+2025-10-22 20:15:28 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:15:28 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:15:28 [main] INFO  
+🔹 Processing row 3: 303 - Leather cleaner and conditioner
+2025-10-22 20:15:34 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:15:34 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "303-Leather cleaner and conditioner.pdf",
+            "productName": "Leather cleaner and conditioner",
+            "manufacturer": "303",
+            "status": "success",
+            "sdsId": "68f8ee22bfb6e7e698eccc7a"
+        }
+    ]
+}
+2025-10-22 20:15:34 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:15:34 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:15:34 [main] INFO  
+🔹 Processing row 4: 409 - 409 spray
+2025-10-22 20:15:39 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:15:39 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "409-409 spray.pdf",
+            "productName": "409 spray",
+            "manufacturer": "409",
+            "status": "success",
+            "sdsId": "68f8ee27bfb6e7e698eccc7f"
+        }
+    ]
+}
+2025-10-22 20:15:39 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:15:39 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:15:39 [main] INFO  
+🔹 Processing row 5: 134a - 134a
+2025-10-22 20:15:44 [main] INFO  📤 SDS Post HTTP Status: 201
+2025-10-22 20:15:44 [main] INFO  📤 SDS Post Response Body:
+{
+    "success": true,
+    "message": "1 file(s) processed. 1 succeeded, 0 failed.",
+    "data": [
+        {
+            "fileName": "134a-134a.pdf",
+            "productName": "134a",
+            "manufacturer": "134a",
+            "status": "success",
+            "sdsId": "68f8ee2cbfb6e7e698eccc84"
+        }
+    ]
+}
+2025-10-22 20:15:44 [main] INFO  *****************************************************************************************************************
+2025-10-22 20:15:44 [main] INFO  🗑️ Deleted temp file: uc.pdf
+2025-10-22 20:15:44 [main] INFO  
+✅ SDS processing complete.

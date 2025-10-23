@@ -23,7 +23,7 @@ public class SDSPoster {
      * Ensures each entry matches exactly the required payload format.
      */
     public static void postSDS(List<Map<String, Object>> payloadList, String token) {
-        RestAssured.baseURI = "https://dev.cciapp.net";
+        RestAssured.baseURI = "https://uat.cciapp.net";
         Gson gson = new Gson();
 
         List<Map<String, Object>> formattedPayloadList = new ArrayList<>();
